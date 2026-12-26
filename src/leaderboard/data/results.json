@@ -1,0 +1,5654 @@
+[
+  {
+    "name": "claude-fable-5.2",
+    "displayName": "Claude Fable 5.2",
+    "lab": "claude",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "claude-fable-5.2",
+    "turns": 161.09,
+    "tokens": 25.28,
+    "cost": 48.12760269333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 34.00106925,
+        "tokens": 21.7191755,
+        "turns": 140.75
+      },
+      "P50": {
+        "cost": 44.706607,
+        "tokens": 25.152262,
+        "turns": 159.0
+      },
+      "P95": {
+        "cost": 89.58821865,
+        "tokens": 35.42969095,
+        "turns": 219.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.278126099281975,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 55.41
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.56
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.6266666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 45.04
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 3.9966666666666666
+        },
+        {
+          "name": "TaskGet",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskList",
+          "callsPerTask": 0.29333333333333333
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 7.87
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 9.396666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 6.05
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.91
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 1.4333333333333333
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 2.256666666666667
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.20333333333333334
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.18666666666666668
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.37
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.15666666666666668
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 2.5
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.10333333333333333
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.49333333333333335
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.22666666666666666
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 55.163333333333334
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 6.093333333333334
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.56
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 5.366666666666666
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.3433333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.04
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 114.0,
+        "missed": 63.333333333333336,
+        "uncovered": 56.666666666666664
+      },
+      "Correctness": {
+        "detected": 44.0,
+        "missed": 26.666666666666668,
+        "uncovered": 22.333333333333332
+      },
+      "Constraint": {
+        "detected": 23.333333333333332,
+        "missed": 19.333333333333332,
+        "uncovered": 78.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 79.95
+      },
+      "precision": {
+        "value": 31.27
+      },
+      "recall": {
+        "value": 37.99
+      },
+      "f1": {
+        "value": 31.68
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 86.57,
+        "precision": 26.07,
+        "recall": 47.98,
+        "f1": 29.38
+      },
+      "Correctness": {
+        "coverage": 84.3,
+        "precision": 24.34,
+        "recall": 47.04,
+        "f1": 25.38
+      },
+      "Constraint": {
+        "coverage": 51.74,
+        "precision": 19.33,
+        "recall": 16.62,
+        "f1": 15.28
+      }
+    }
+  },
+  {
+    "name": "gpt-6.2-astra",
+    "displayName": "GPT-6.2 Astra",
+    "lab": "openai",
+    "effort": "max",
+    "harness": "Codex CLI",
+    "key": "gpt-6.2-astra",
+    "turns": 49.78,
+    "tokens": 1.89,
+    "cost": 4.2932775266666665,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 3.6029835,
+        "tokens": 1.393368,
+        "turns": 40.0
+      },
+      "P50": {
+        "cost": 4.127965,
+        "tokens": 1.7221195,
+        "turns": 46.5
+      },
+      "P95": {
+        "cost": 6.05942615,
+        "tokens": 3.42695255,
+        "turns": 83.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0755942417140945,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 9.293333333333333
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 2.02
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.3933333333333333
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.043333333333333335
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.7033333333333334
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.15333333333333332
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.0566666666666666
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.07333333333333333
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 9.026666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 3.2
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.3233333333333333
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 13.503333333333334
+        },
+        {
+          "name": "list_mcp_resource_templates",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "list_mcp_resources",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 5.0
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.11666666666666667
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 8.493333333333334
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 119.0,
+        "missed": 52.333333333333336,
+        "uncovered": 62.666666666666664
+      },
+      "Correctness": {
+        "detected": 51.0,
+        "missed": 21.666666666666668,
+        "uncovered": 20.333333333333332
+      },
+      "Constraint": {
+        "detected": 29.666666666666668,
+        "missed": 23.0,
+        "uncovered": 68.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 79.46
+      },
+      "precision": {
+        "value": 27.74
+      },
+      "recall": {
+        "value": 43.35
+      },
+      "f1": {
+        "value": 31.43
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.56,
+        "precision": 24.77,
+        "recall": 51.61,
+        "f1": 28.35
+      },
+      "Correctness": {
+        "coverage": 85.41,
+        "precision": 26.75,
+        "recall": 52.96,
+        "f1": 28.12
+      },
+      "Constraint": {
+        "coverage": 55.02,
+        "precision": 23.54,
+        "recall": 22.66,
+        "f1": 19.92
+      }
+    }
+  },
+  {
+    "name": "gemini-4-neon",
+    "displayName": "Gemini 4 Neon",
+    "lab": "gemini",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "gemini-4-neon",
+    "turns": 123.33,
+    "tokens": 10.32,
+    "cost": 10.42243151,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 4.22189125,
+        "tokens": 5.30521425,
+        "turns": 78.0
+      },
+      "P50": {
+        "cost": 7.7661735,
+        "tokens": 8.5704215,
+        "turns": 109.0
+      },
+      "P95": {
+        "cost": 29.26263485,
+        "tokens": 23.45162975,
+        "turns": 242.2
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.6053029893507755,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 22.29
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 4.153333333333333
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.78
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.17
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 28.65
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 1.1766666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 61.64333333333333
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.7533333333333333
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.5566666666666666
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.07
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 28.883333333333333
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.17333333333333334
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 6.45
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 3.6333333333333333
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.04
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.7233333333333334
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 8.816666666666666
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.09666666666666666
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.11333333333333333
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 2.4133333333333336
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.25333333333333335
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 7.943333333333333
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.12666666666666668
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 5.6433333333333335
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.3
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 1.0633333333333332
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 9.383333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 1.66
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 112.33333333333333,
+        "missed": 66.33333333333333,
+        "uncovered": 55.333333333333336
+      },
+      "Correctness": {
+        "detected": 37.333333333333336,
+        "missed": 29.333333333333332,
+        "uncovered": 26.333333333333332
+      },
+      "Constraint": {
+        "detected": 30.0,
+        "missed": 22.0,
+        "uncovered": 69.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 80.56
+      },
+      "precision": {
+        "value": 31.02
+      },
+      "recall": {
+        "value": 38.51
+      },
+      "f1": {
+        "value": 31.16
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 86.5,
+        "precision": 28.11,
+        "recall": 49.94,
+        "f1": 29.94
+      },
+      "Correctness": {
+        "coverage": 83.2,
+        "precision": 20.89,
+        "recall": 39.39,
+        "f1": 21.39
+      },
+      "Constraint": {
+        "coverage": 56.31,
+        "precision": 22.46,
+        "recall": 23.02,
+        "f1": 19.71
+      }
+    }
+  },
+  {
+    "name": "claude-opus-5.5",
+    "displayName": "Claude Opus 5.5",
+    "lab": "claude",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "claude-opus-5.5",
+    "turns": 128.77,
+    "tokens": 19.86,
+    "cost": 13.40673059,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 8.388426,
+        "tokens": 15.50513725,
+        "turns": 105.0
+      },
+      "P50": {
+        "cost": 11.5960275,
+        "tokens": 19.2083185,
+        "turns": 124.0
+      },
+      "P95": {
+        "cost": 27.7688175,
+        "tokens": 29.77089425,
+        "turns": 180.15
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.4473983950297695,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 39.89
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.42333333333333334
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 27.803333333333335
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 3.93
+        },
+        {
+          "name": "TaskList",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 7.83
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 3.28
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 22.39666666666667
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.37
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 1.3466666666666667
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.07333333333333333
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 11.823333333333334
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.19
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.6433333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 1.7733333333333334
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.10666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.4266666666666667
+        },
+        {
+          "name": "browser_mouse_move_xy",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 7.596666666666667
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.16333333333333333
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.4833333333333334
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.49
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 33.33
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 6.663333333333333
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.8533333333333334
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 7.846666666666667
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 3.3266666666666667
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.9666666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 107.66666666666667,
+        "missed": 67.66666666666667,
+        "uncovered": 58.666666666666664
+      },
+      "Correctness": {
+        "detected": 44.333333333333336,
+        "missed": 25.0,
+        "uncovered": 23.666666666666668
+      },
+      "Constraint": {
+        "detected": 18.0,
+        "missed": 22.0,
+        "uncovered": 81.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 79.91
+      },
+      "precision": {
+        "value": 31.34
+      },
+      "recall": {
+        "value": 35.68
+      },
+      "f1": {
+        "value": 30.4
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 86.36,
+        "precision": 26.67,
+        "recall": 45.63,
+        "f1": 28.37
+      },
+      "Correctness": {
+        "coverage": 83.09,
+        "precision": 26.0,
+        "recall": 46.27,
+        "f1": 26.02
+      },
+      "Constraint": {
+        "coverage": 51.72,
+        "precision": 16.48,
+        "recall": 12.26,
+        "f1": 12.38
+      }
+    }
+  },
+  {
+    "name": "gpt-6.2-sol",
+    "displayName": "GPT-6.2 Sol",
+    "lab": "openai",
+    "effort": "max",
+    "harness": "Codex CLI",
+    "key": "gpt-6.2-sol",
+    "turns": 47.85,
+    "tokens": 1.8,
+    "cost": 1.1883579866666665,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.9310195,
+        "tokens": 1.22969525,
+        "turns": 37.0
+      },
+      "P50": {
+        "cost": 1.106015,
+        "tokens": 1.6072005,
+        "turns": 44.0
+      },
+      "P95": {
+        "cost": 1.9641855,
+        "tokens": 3.62572285,
+        "turns": 82.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0339974919882962,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 8.503333333333334
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 2.1166666666666667
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.19666666666666666
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.1
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.47
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.36333333333333334
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.0133333333333334
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.15
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 9.336666666666666
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 3.52
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.16
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 13.413333333333334
+        },
+        {
+          "name": "list_mcp_resource_templates",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "list_mcp_resources",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 4.993333333333333
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 4.926666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 109.0,
+        "missed": 60.333333333333336,
+        "uncovered": 64.66666666666667
+      },
+      "Correctness": {
+        "detected": 46.333333333333336,
+        "missed": 25.0,
+        "uncovered": 21.666666666666668
+      },
+      "Constraint": {
+        "detected": 17.0,
+        "missed": 22.666666666666668,
+        "uncovered": 81.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 76.7
+      },
+      "precision": {
+        "value": 28.71
+      },
+      "recall": {
+        "value": 36.75
+      },
+      "f1": {
+        "value": 30.0
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 83.28,
+        "precision": 24.97,
+        "recall": 46.89,
+        "f1": 28.22
+      },
+      "Correctness": {
+        "coverage": 82.18,
+        "precision": 26.5,
+        "recall": 47.91,
+        "f1": 26.87
+      },
+      "Constraint": {
+        "coverage": 47.42,
+        "precision": 16.01,
+        "recall": 13.02,
+        "f1": 12.71
+      }
+    }
+  },
+  {
+    "name": "gpt-6.1-sol",
+    "displayName": "GPT-6.1 Sol",
+    "lab": "openai",
+    "effort": "max",
+    "harness": "Codex CLI",
+    "key": "gpt-6.1-sol",
+    "turns": 95.57,
+    "tokens": 4.8,
+    "cost": 1.4895987499999999,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.13540875,
+        "tokens": 3.89430375,
+        "turns": 87.75
+      },
+      "P50": {
+        "cost": 1.3867665,
+        "tokens": 4.7963585,
+        "turns": 100.5
+      },
+      "P95": {
+        "cost": 2.4469433,
+        "tokens": 7.51440865,
+        "turns": 125.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0023717345052492,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 23.686666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 5.553333333333334
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.7333333333333333
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.8666666666666667
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.04
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.12
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.19
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.3333333333333333
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.19
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.6066666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.21666666666666667
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 35.053333333333335
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 7.64
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.54
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.9333333333333333
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.06333333333333334
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 11.463333333333333
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 5.003333333333333
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.7466666666666667
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 0.68
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 109.33333333333333,
+        "missed": 63.666666666666664,
+        "uncovered": 61.0
+      },
+      "Correctness": {
+        "detected": 42.333333333333336,
+        "missed": 28.666666666666668,
+        "uncovered": 22.0
+      },
+      "Constraint": {
+        "detected": 18.0,
+        "missed": 24.666666666666668,
+        "uncovered": 78.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 79.44
+      },
+      "precision": {
+        "value": 28.51
+      },
+      "recall": {
+        "value": 36.26
+      },
+      "f1": {
+        "value": 29.55
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 85.3,
+        "precision": 25.27,
+        "recall": 45.91,
+        "f1": 27.89
+      },
+      "Correctness": {
+        "coverage": 83.41,
+        "precision": 24.29,
+        "recall": 43.99,
+        "f1": 24.4
+      },
+      "Constraint": {
+        "coverage": 54.8,
+        "precision": 14.66,
+        "recall": 13.13,
+        "f1": 11.8
+      }
+    }
+  },
+  {
+    "name": "gpt-6-astra",
+    "displayName": "GPT-6 Astra",
+    "lab": "openai",
+    "effort": "max",
+    "harness": "Codex CLI",
+    "key": "gpt-6-astra",
+    "turns": 99.05,
+    "tokens": 5.0,
+    "cost": 9.490412303333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 7.772407,
+        "tokens": 4.17518025,
+        "turns": 90.0
+      },
+      "P50": {
+        "cost": 8.9917415,
+        "tokens": 4.854969,
+        "turns": 99.0
+      },
+      "P95": {
+        "cost": 14.0710028,
+        "tokens": 7.4075832,
+        "turns": 125.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 0.9990576832469543,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 29.866666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 4.7
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.65
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.5466666666666666
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.09666666666666666
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.10666666666666667
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.08
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.19
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.12
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.38333333333333336
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.27666666666666667
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 38.86666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 7.39
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.7233333333333334
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 1.0233333333333334
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 6.8533333333333335
+        },
+        {
+          "name": "list_mcp_resource_templates",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "list_mcp_resources",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 5.0
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.7833333333333333
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 0.09
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 113.66666666666667,
+        "missed": 57.666666666666664,
+        "uncovered": 62.666666666666664
+      },
+      "Correctness": {
+        "detected": 43.666666666666664,
+        "missed": 27.666666666666668,
+        "uncovered": 21.666666666666668
+      },
+      "Constraint": {
+        "detected": 23.333333333333332,
+        "missed": 21.0,
+        "uncovered": 76.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 79.81
+      },
+      "precision": {
+        "value": 27.44
+      },
+      "recall": {
+        "value": 38.37
+      },
+      "f1": {
+        "value": 29.32
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.96,
+        "precision": 23.74,
+        "recall": 47.25,
+        "f1": 27.17
+      },
+      "Correctness": {
+        "coverage": 84.98,
+        "precision": 25.69,
+        "recall": 45.54,
+        "f1": 25.74
+      },
+      "Constraint": {
+        "coverage": 56.5,
+        "precision": 20.45,
+        "recall": 16.99,
+        "f1": 15.73
+      }
+    }
+  },
+  {
+    "name": "kimi-k3.1-pro",
+    "displayName": "Kimi K3.1 Pro",
+    "lab": "kimi",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "kimi-k3.1-pro",
+    "turns": 90.91,
+    "tokens": 6.1,
+    "cost": 2.5901830500000003,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 2.055576,
+        "tokens": 4.82337325,
+        "turns": 77.0
+      },
+      "P50": {
+        "cost": 2.5013975,
+        "tokens": 5.987725,
+        "turns": 90.0
+      },
+      "P95": {
+        "cost": 4.1116706,
+        "tokens": 9.7826541,
+        "turns": 127.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1807215663269048,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 18.993333333333332
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 12.54
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 2.3
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.5233333333333333
+        },
+        {
+          "name": "ListAgents",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 11.773333333333333
+        },
+        {
+          "name": "SendMessage",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Skill",
+          "callsPerTask": 0.5
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 3.72
+        },
+        {
+          "name": "TaskGet",
+          "callsPerTask": 0.6266666666666667
+        },
+        {
+          "name": "TaskList",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 7.46
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 1.5533333333333332
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 5.7
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.4766666666666667
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 1.75
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.23333333333333334
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.44
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.6566666666666667
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.4
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.04
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 29.066666666666666
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 5.946666666666666
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.24666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.7866666666666666
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.16666666666666666
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 78.33333333333333,
+        "missed": 88.66666666666667,
+        "uncovered": 67.0
+      },
+      "Correctness": {
+        "detected": 33.333333333333336,
+        "missed": 33.333333333333336,
+        "uncovered": 26.333333333333332
+      },
+      "Constraint": {
+        "detected": 11.0,
+        "missed": 25.666666666666668,
+        "uncovered": 84.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 77.61
+      },
+      "precision": {
+        "value": 24.86
+      },
+      "recall": {
+        "value": 25.62
+      },
+      "f1": {
+        "value": 23.12
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.7,
+        "precision": 21.78,
+        "recall": 34.39,
+        "f1": 22.57
+      },
+      "Correctness": {
+        "coverage": 80.38,
+        "precision": 21.75,
+        "recall": 34.97,
+        "f1": 21.3
+      },
+      "Constraint": {
+        "coverage": 48.93,
+        "precision": 8.67,
+        "recall": 7.28,
+        "f1": 7.08
+      }
+    }
+  },
+  {
+    "name": "claude-opus-5",
+    "displayName": "Claude Opus 5",
+    "lab": "claude",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "claude-opus-5",
+    "turns": 133.39,
+    "tokens": 15.36,
+    "cost": 19.33754804333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 10.88075025,
+        "tokens": 9.0705995,
+        "turns": 89.75
+      },
+      "P50": {
+        "cost": 16.4427775,
+        "tokens": 13.6862965,
+        "turns": 127.0
+      },
+      "P95": {
+        "cost": 41.56974565,
+        "tokens": 29.9388086,
+        "turns": 226.15
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0675462928255492,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 22.456666666666667
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 10.753333333333334
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.1533333333333333
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 36.71
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.79
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 31.60333333333333
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.10666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 3.47
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 2.3466666666666667
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.043333333333333335
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.36
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 6.96
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 2.0866666666666664
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.27
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.94
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.16333333333333333
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 4.626666666666667
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.25
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.7666666666666667
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 4.77
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.3466666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 71.33333333333333,
+        "missed": 92.66666666666667,
+        "uncovered": 70.0
+      },
+      "Correctness": {
+        "detected": 28.0,
+        "missed": 39.0,
+        "uncovered": 26.0
+      },
+      "Constraint": {
+        "detected": 8.0,
+        "missed": 23.0,
+        "uncovered": 90.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 75.48
+      },
+      "precision": {
+        "value": 28.83
+      },
+      "recall": {
+        "value": 22.03
+      },
+      "f1": {
+        "value": 22.59
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 82.76,
+        "precision": 24.53,
+        "recall": 30.0,
+        "f1": 22.17
+      },
+      "Correctness": {
+        "coverage": 79.64,
+        "precision": 22.22,
+        "recall": 29.55,
+        "f1": 20.4
+      },
+      "Constraint": {
+        "coverage": 46.84,
+        "precision": 8.33,
+        "recall": 6.48,
+        "f1": 6.76
+      }
+    }
+  },
+  {
+    "name": "qwen3.8-max-0902",
+    "displayName": "Qwen3.8 Max (0902)",
+    "lab": "qwen",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "qwen3.8-max-0902",
+    "turns": 77.14,
+    "tokens": 6.48,
+    "cost": 2.4002374866666667,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.372534,
+        "tokens": 3.186778,
+        "turns": 45.0
+      },
+      "P50": {
+        "cost": 1.956638,
+        "tokens": 4.9035725,
+        "turns": 62.0
+      },
+      "P95": {
+        "cost": 5.151124,
+        "tokens": 15.4407227,
+        "turns": 168.1
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.2554772913875805,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 23.66
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 1.7666666666666666
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "Other",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 10.486666666666666
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 1.2766666666666666
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 2.4
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 3.32
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 14.566666666666666
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.23
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.6133333333333333
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 12.656666666666666
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.9133333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 2.4366666666666665
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.16666666666666666
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 4.0
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.49
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.16666666666666666
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 12.49
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.11
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 2.216666666666667
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.08666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.16
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 2.24
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.17
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 59.666666666666664,
+        "missed": 109.33333333333333,
+        "uncovered": 65.0
+      },
+      "Correctness": {
+        "detected": 20.666666666666668,
+        "missed": 46.0,
+        "uncovered": 26.333333333333332
+      },
+      "Constraint": {
+        "detected": 4.0,
+        "missed": 27.0,
+        "uncovered": 90.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 77.69
+      },
+      "precision": {
+        "value": 27.2
+      },
+      "recall": {
+        "value": 16.78
+      },
+      "f1": {
+        "value": 18.61
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 85.45,
+        "precision": 25.71,
+        "recall": 25.41,
+        "f1": 21.4
+      },
+      "Correctness": {
+        "coverage": 79.17,
+        "precision": 17.17,
+        "recall": 21.45,
+        "f1": 16.11
+      },
+      "Constraint": {
+        "coverage": 49.21,
+        "precision": 4.23,
+        "recall": 3.62,
+        "f1": 3.6
+      }
+    }
+  },
+  {
+    "name": "glm-5.3",
+    "displayName": "GLM-5.3",
+    "lab": "zai",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "glm-5.3",
+    "turns": 157.52,
+    "tokens": 14.03,
+    "cost": 4.003189416666666,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 2.491933,
+        "tokens": 8.37702925,
+        "turns": 106.0
+      },
+      "P50": {
+        "cost": 3.6489255,
+        "tokens": 12.6204925,
+        "turns": 148.0
+      },
+      "P95": {
+        "cost": 8.14709225,
+        "tokens": 29.68254855,
+        "turns": 270.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.113041454176101,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 39.13666666666666
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 3.84
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.07333333333333333
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.96
+        },
+        {
+          "name": "Other",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 16.873333333333335
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 2.87
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 5.656666666666666
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 5.8533333333333335
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 36.36
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.24666666666666667
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.25333333333333335
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 23.46
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 3.0933333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 8.0
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.39
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 5.9366666666666665
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.6266666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.11666666666666667
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 9.77
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.12666666666666668
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 3.79
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.16
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.14666666666666667
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 5.49
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.79
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 53.0,
+        "missed": 108.66666666666667,
+        "uncovered": 72.33333333333333
+      },
+      "Correctness": {
+        "detected": 19.0,
+        "missed": 44.333333333333336,
+        "uncovered": 29.666666666666668
+      },
+      "Constraint": {
+        "detected": 4.666666666666667,
+        "missed": 27.333333333333332,
+        "uncovered": 89.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 76.29
+      },
+      "precision": {
+        "value": 25.17
+      },
+      "recall": {
+        "value": 15.35
+      },
+      "f1": {
+        "value": 17.31
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.33,
+        "precision": 23.94,
+        "recall": 22.74,
+        "f1": 20.12
+      },
+      "Correctness": {
+        "coverage": 78.23,
+        "precision": 17.27,
+        "recall": 19.58,
+        "f1": 15.55
+      },
+      "Constraint": {
+        "coverage": 46.99,
+        "precision": 5.09,
+        "recall": 4.46,
+        "f1": 4.4
+      }
+    }
+  },
+  {
+    "name": "deepseek-v4.1-flash-1017",
+    "displayName": "DeepSeek V4.1 Flash 1017",
+    "lab": "deepseek",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "deepseek-v4.1-flash-1017",
+    "turns": 109.7,
+    "tokens": 9.61,
+    "cost": 0.16604267333333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.1180685,
+        "tokens": 3.76635125,
+        "turns": 52.0
+      },
+      "P50": {
+        "cost": 0.150288,
+        "tokens": 6.724075,
+        "turns": 91.0
+      },
+      "P95": {
+        "cost": 0.30176365,
+        "tokens": 25.9861011,
+        "turns": 250.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1025828015800667,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 27.876666666666665
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 1.16
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.14
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 10.97
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 0.08
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.1266666666666665
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 28.576666666666668
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.31
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 15.94
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 2.71
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 2.46
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.043333333333333335
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.4033333333333333
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 6.4
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.6533333333333333
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.07333333333333333
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.446666666666667
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.09666666666666666
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 5.796666666666667
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.07666666666666666
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.33
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 3.6133333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.5033333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 54.666666666666664,
+        "missed": 111.33333333333333,
+        "uncovered": 68.0
+      },
+      "Correctness": {
+        "detected": 19.333333333333332,
+        "missed": 44.333333333333336,
+        "uncovered": 29.333333333333332
+      },
+      "Constraint": {
+        "detected": 2.6666666666666665,
+        "missed": 27.0,
+        "uncovered": 91.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 76.04
+      },
+      "precision": {
+        "value": 23.25
+      },
+      "recall": {
+        "value": 15.6
+      },
+      "f1": {
+        "value": 16.99
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 83.95,
+        "precision": 23.87,
+        "recall": 24.77,
+        "f1": 20.79
+      },
+      "Correctness": {
+        "coverage": 77.88,
+        "precision": 16.37,
+        "recall": 19.76,
+        "f1": 14.81
+      },
+      "Constraint": {
+        "coverage": 46.48,
+        "precision": 2.31,
+        "recall": 2.02,
+        "f1": 2.01
+      }
+    }
+  },
+  {
+    "name": "glm-5.3-flash",
+    "displayName": "GLM-5.3-Flash",
+    "lab": "zai",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "glm-5.3-flash",
+    "turns": 130.37,
+    "tokens": 9.96,
+    "cost": 0.33034281666666665,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.207532,
+        "tokens": 5.8990595,
+        "turns": 91.0
+      },
+      "P50": {
+        "cost": 0.292608,
+        "tokens": 8.667943,
+        "turns": 124.5
+      },
+      "P95": {
+        "cost": 0.7013283,
+        "tokens": 22.08367085,
+        "turns": 232.2
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.087852522308302,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 28.96
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.27
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.27666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 11.693333333333333
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 1.1766666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 2.223333333333333
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.5833333333333335
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 33.55
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.06
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.31333333333333335
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 24.223333333333333
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.07666666666666666
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 2.756666666666667
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 4.303333333333334
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.06333333333333334
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.23
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 6.136666666666667
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.5266666666666666
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.08
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.403333333333334
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.07
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 4.5633333333333335
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.19
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.73
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 4.696666666666666
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.5366666666666666
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 49.0,
+        "missed": 115.0,
+        "uncovered": 70.0
+      },
+      "Correctness": {
+        "detected": 18.666666666666668,
+        "missed": 46.0,
+        "uncovered": 28.333333333333332
+      },
+      "Constraint": {
+        "detected": 2.3333333333333335,
+        "missed": 30.333333333333332,
+        "uncovered": 88.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 76.61
+      },
+      "precision": {
+        "value": 22.65
+      },
+      "recall": {
+        "value": 14.19
+      },
+      "f1": {
+        "value": 15.87
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.63,
+        "precision": 20.76,
+        "recall": 20.32,
+        "f1": 17.61
+      },
+      "Correctness": {
+        "coverage": 77.69,
+        "precision": 14.19,
+        "recall": 18.67,
+        "f1": 13.55
+      },
+      "Constraint": {
+        "coverage": 47.93,
+        "precision": 2.25,
+        "recall": 2.02,
+        "f1": 1.95
+      }
+    }
+  },
+  {
+    "name": "qwen3.8-flash",
+    "displayName": "Qwen3.8 Flash",
+    "lab": "qwen",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "qwen3.8-flash",
+    "turns": 98.28,
+    "tokens": 7.43,
+    "cost": 0.14643434666666666,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.088706,
+        "tokens": 4.0569085,
+        "turns": 64.0
+      },
+      "P50": {
+        "cost": 0.1305645,
+        "tokens": 6.2229075,
+        "turns": 92.0
+      },
+      "P95": {
+        "cost": 0.2855332,
+        "tokens": 15.8108507,
+        "turns": 179.1
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1601153128709514,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 25.716666666666665
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.46
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "Other",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 8.113333333333333
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.75
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 1.3066666666666666
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.066666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 23.436666666666667
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.15333333333333332
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.5566666666666666
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 18.026666666666667
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.043333333333333335
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.8466666666666667
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 8.72
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.05333333333333334
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.16333333333333333
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 3.96
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.06
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.09
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.14
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 8.14
+        },
+        {
+          "name": "browser_save_storage_state",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 4.753333333333333
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.11666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.11333333333333333
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 3.8566666666666665
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.23333333333333334
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 46.0,
+        "missed": 118.33333333333333,
+        "uncovered": 69.66666666666667
+      },
+      "Correctness": {
+        "detected": 17.333333333333332,
+        "missed": 46.0,
+        "uncovered": 29.666666666666668
+      },
+      "Constraint": {
+        "detected": 4.666666666666667,
+        "missed": 26.666666666666668,
+        "uncovered": 89.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 75.79
+      },
+      "precision": {
+        "value": 24.27
+      },
+      "recall": {
+        "value": 12.88
+      },
+      "f1": {
+        "value": 14.99
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.36,
+        "precision": 22.66,
+        "recall": 18.51,
+        "f1": 17.47
+      },
+      "Correctness": {
+        "coverage": 76.38,
+        "precision": 14.43,
+        "recall": 18.03,
+        "f1": 13.52
+      },
+      "Constraint": {
+        "coverage": 45.63,
+        "precision": 4.17,
+        "recall": 3.28,
+        "f1": 3.3
+      }
+    }
+  },
+  {
+    "name": "qwen3.8-27b",
+    "displayName": "Qwen3.8 27B",
+    "lab": "qwen",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "qwen3.8-27b",
+    "turns": 132.29,
+    "tokens": 12.8,
+    "cost": 1.2649984333333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.8464235,
+        "tokens": 8.01461275,
+        "turns": 98.75
+      },
+      "P50": {
+        "cost": 1.1300115,
+        "tokens": 11.2346975,
+        "turns": 124.0
+      },
+      "P95": {
+        "cost": 2.53182285,
+        "tokens": 27.02375025,
+        "turns": 225.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.2330931263858094,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 35.07666666666667
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.26666666666666666
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.24666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 14.303333333333333
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 3.54
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 6.833333333333333
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 4.923333333333333
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 32.08
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.5
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.54
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 23.016666666666666
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.04
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 2.9233333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 11.07
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.5166666666666667
+        },
+        {
+          "name": "browser_mouse_move",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 5.8133333333333335
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_network_request",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.3866666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.11
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 8.14
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.16666666666666666
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 6.246666666666667
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.13333333333333333
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.43
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 4.173333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.47333333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 45.0,
+        "missed": 119.66666666666667,
+        "uncovered": 69.33333333333333
+      },
+      "Correctness": {
+        "detected": 14.333333333333334,
+        "missed": 47.666666666666664,
+        "uncovered": 31.0
+      },
+      "Constraint": {
+        "detected": 2.3333333333333335,
+        "missed": 27.0,
+        "uncovered": 91.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 75.68
+      },
+      "precision": {
+        "value": 22.31
+      },
+      "recall": {
+        "value": 12.22
+      },
+      "f1": {
+        "value": 14.27
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.98,
+        "precision": 22.16,
+        "recall": 18.14,
+        "f1": 17.43
+      },
+      "Correctness": {
+        "coverage": 74.94,
+        "precision": 13.52,
+        "recall": 14.98,
+        "f1": 12.36
+      },
+      "Constraint": {
+        "coverage": 44.36,
+        "precision": 2.35,
+        "recall": 1.94,
+        "f1": 1.96
+      }
+    }
+  },
+  {
+    "name": "kimi-k3",
+    "displayName": "Kimi K3",
+    "lab": "kimi",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "kimi-k3",
+    "turns": 90.39,
+    "tokens": 5.45,
+    "cost": 2.25697627,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.42147825,
+        "tokens": 3.12235975,
+        "turns": 63.0
+      },
+      "P50": {
+        "cost": 2.001818,
+        "tokens": 4.729054,
+        "turns": 85.0
+      },
+      "P95": {
+        "cost": 4.5467586,
+        "tokens": 11.5986133,
+        "turns": 164.15
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0777769582534298,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 16.216666666666665
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 8.98
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.9833333333333333
+        },
+        {
+          "name": "TaskGet",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 1.9533333333333334
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.39
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 20.596666666666668
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.44666666666666666
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.30333333333333334
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 16.43
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.6933333333333334
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 4.1033333333333335
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.13333333333333333
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 4.02
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.08
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.173333333333334
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.08
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 4.673333333333333
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.12
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 2.4033333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.3233333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 38.0,
+        "missed": 127.66666666666667,
+        "uncovered": 68.33333333333333
+      },
+      "Correctness": {
+        "detected": 14.0,
+        "missed": 47.666666666666664,
+        "uncovered": 31.333333333333332
+      },
+      "Constraint": {
+        "detected": 2.0,
+        "missed": 24.666666666666668,
+        "uncovered": 94.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 74.56
+      },
+      "precision": {
+        "value": 19.19
+      },
+      "recall": {
+        "value": 10.67
+      },
+      "f1": {
+        "value": 12.46
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 83.9,
+        "precision": 18.84,
+        "recall": 17.31,
+        "f1": 15.5
+      },
+      "Correctness": {
+        "coverage": 73.32,
+        "precision": 12.81,
+        "recall": 13.25,
+        "f1": 11.16
+      },
+      "Constraint": {
+        "coverage": 42.98,
+        "precision": 1.41,
+        "recall": 1.52,
+        "f1": 1.41
+      }
+    }
+  },
+  {
+    "name": "glm-5.2",
+    "displayName": "GLM-5.2",
+    "lab": "zai",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "glm-5.2",
+    "turns": 86.43,
+    "tokens": 7.36,
+    "cost": 2.2804145566666665,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.11786025,
+        "tokens": 3.10297625,
+        "turns": 44.0
+      },
+      "P50": {
+        "cost": 1.6750685,
+        "tokens": 5.135882,
+        "turns": 70.5
+      },
+      "P95": {
+        "cost": 5.39237065,
+        "tokens": 18.9049925,
+        "turns": 185.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1872035172972346,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 14.48
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 1.7033333333333334
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.18
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 13.37
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 1.9633333333333334
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 3.533333333333333
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 4.483333333333333
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 16.3
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.15
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.3
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 14.926666666666666
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.3066666666666666
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 5.216666666666667
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.18666666666666668
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 5.19
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.5966666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.11333333333333333
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 8.37
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 6.256666666666667
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 3.013333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.8266666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 25.666666666666668,
+        "missed": 130.66666666666666,
+        "uncovered": 77.66666666666667
+      },
+      "Correctness": {
+        "detected": 11.0,
+        "missed": 48.333333333333336,
+        "uncovered": 33.666666666666664
+      },
+      "Constraint": {
+        "detected": 2.3333333333333335,
+        "missed": 26.333333333333332,
+        "uncovered": 92.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 73.48
+      },
+      "precision": {
+        "value": 14.49
+      },
+      "recall": {
+        "value": 7.48
+      },
+      "f1": {
+        "value": 9.08
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 83.12,
+        "precision": 14.74,
+        "recall": 11.15,
+        "f1": 11.71
+      },
+      "Correctness": {
+        "coverage": 70.51,
+        "precision": 9.34,
+        "recall": 11.34,
+        "f1": 9.15
+      },
+      "Constraint": {
+        "coverage": 44.61,
+        "precision": 1.93,
+        "recall": 1.77,
+        "f1": 1.77
+      }
+    }
+  },
+  {
+    "name": "qwen3.7-max",
+    "displayName": "Qwen3.7 Max",
+    "lab": "qwen",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "qwen3.7-max",
+    "turns": 100.83,
+    "tokens": 7.19,
+    "cost": 2.3367835133333332,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.60777875,
+        "tokens": 4.82763075,
+        "turns": 78.0
+      },
+      "P50": {
+        "cost": 2.22219,
+        "tokens": 6.79128,
+        "turns": 98.0
+      },
+      "P95": {
+        "cost": 4.2794974,
+        "tokens": 13.64676045,
+        "turns": 168.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1466446280991736,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.43333333333333335
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 8.56
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.55
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.08666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 15.513333333333334
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 1.7033333333333334
+        },
+        {
+          "name": "TaskList",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 3.33
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.13
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 22.746666666666666
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.16
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.05333333333333334
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 3.1566666666666667
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.056666666666666664
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.24
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 11.133333333333333
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.22333333333333333
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 4.98
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.66
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 5.86
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.09333333333333334
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 27.6
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.19333333333333333
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 4.76
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.29
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 8.666666666666666,
+        "missed": 139.33333333333334,
+        "uncovered": 86.0
+      },
+      "Correctness": {
+        "detected": 3.0,
+        "missed": 51.666666666666664,
+        "uncovered": 38.333333333333336
+      },
+      "Constraint": {
+        "detected": 2.0,
+        "missed": 16.666666666666668,
+        "uncovered": 102.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 67.77
+      },
+      "precision": {
+        "value": 6.19
+      },
+      "recall": {
+        "value": 2.91
+      },
+      "f1": {
+        "value": 3.65
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 79.43,
+        "precision": 6.35,
+        "recall": 4.51,
+        "f1": 4.65
+      },
+      "Correctness": {
+        "coverage": 65.24,
+        "precision": 3.02,
+        "recall": 3.49,
+        "f1": 3.09
+      },
+      "Constraint": {
+        "coverage": 32.16,
+        "precision": 1.47,
+        "recall": 1.49,
+        "f1": 1.47
+      }
+    }
+  },
+  {
+    "name": "deepseek-v4-pro",
+    "displayName": "DeepSeek V4 Pro",
+    "lab": "deepseek",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "deepseek-v4-pro",
+    "turns": 102.83,
+    "tokens": 6.64,
+    "cost": 0.5327426333333333,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.37815225,
+        "tokens": 3.839179,
+        "turns": 71.0
+      },
+      "P50": {
+        "cost": 0.4940145,
+        "tokens": 5.9111315,
+        "turns": 95.0
+      },
+      "P95": {
+        "cost": 0.940064,
+        "tokens": 14.00493865,
+        "turns": 178.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1043760129659643,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.21666666666666667
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 6.596666666666667
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.6166666666666667
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.5233333333333333
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 1.0
+        },
+        {
+          "name": "ListAgents",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 14.686666666666667
+        },
+        {
+          "name": "SendMessage",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 2.76
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 5.406666666666666
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.1466666666666665
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 22.42
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.3433333333333333
+        },
+        {
+          "name": "browser_dismiss",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 5.8566666666666665
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.9666666666666667
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 5.16
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.04
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.14333333333333334
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 6.92
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.1433333333333333
+        },
+        {
+          "name": "browser_read",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.44
+        },
+        {
+          "name": "browser_screenshot",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_scroll_to",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.27
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 19.473333333333333
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.05
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.25333333333333335
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 5.543333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.39
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 7.0,
+        "missed": 124.33333333333333,
+        "uncovered": 102.66666666666667
+      },
+      "Correctness": {
+        "detected": 5.666666666666667,
+        "missed": 43.0,
+        "uncovered": 44.333333333333336
+      },
+      "Constraint": {
+        "detected": 1.3333333333333333,
+        "missed": 18.0,
+        "uncovered": 101.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 62.32
+      },
+      "precision": {
+        "value": 5.28
+      },
+      "recall": {
+        "value": 2.6
+      },
+      "f1": {
+        "value": 3.15
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 72.81,
+        "precision": 4.41,
+        "recall": 3.28,
+        "f1": 3.28
+      },
+      "Correctness": {
+        "coverage": 58.6,
+        "precision": 5.28,
+        "recall": 5.11,
+        "f1": 4.88
+      },
+      "Constraint": {
+        "coverage": 31.32,
+        "precision": 0.91,
+        "recall": 0.94,
+        "f1": 0.91
+      }
+    }
+  },
+  {
+    "name": "deepseek-v4.1-flash-1214",
+    "displayName": "DeepSeek V4.1 Flash 1214",
+    "lab": "deepseek",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "deepseek-v4.1-flash-1214",
+    "turns": 53.82,
+    "tokens": 4.08,
+    "cost": 0.10089640000000001,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.07634525,
+        "tokens": 1.788709,
+        "turns": 28.0
+      },
+      "P50": {
+        "cost": 0.0954465,
+        "tokens": 2.6144925,
+        "turns": 36.0
+      },
+      "P95": {
+        "cost": 0.16616465,
+        "tokens": 11.36494225,
+        "turns": 140.25
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.2107773304428615,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 22.42
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.7166666666666667
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "Other",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 10.813333333333333
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 1.65
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 8.883333333333333
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.20333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 5.513333333333334
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 1.0866666666666667
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.6633333333333333
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 2.7666666666666666
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.18333333333333332
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.08
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 6.91
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.07333333333333333
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 2.0233333333333334
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.15
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.5966666666666667
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.15666666666666668
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 63.333333333333336,
+        "missed": 102.0,
+        "uncovered": 68.66666666666667
+      },
+      "Correctness": {
+        "detected": 25.666666666666668,
+        "missed": 42.666666666666664,
+        "uncovered": 24.666666666666668
+      },
+      "Constraint": {
+        "detected": 4.333333333333333,
+        "missed": 28.0,
+        "uncovered": 88.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 77.0
+      },
+      "precision": {
+        "value": 24.67
+      },
+      "recall": {
+        "value": 19.04
+      },
+      "f1": {
+        "value": 19.43
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.59,
+        "precision": 23.59,
+        "recall": 27.11,
+        "f1": 21.52
+      },
+      "Correctness": {
+        "coverage": 80.81,
+        "precision": 18.0,
+        "recall": 25.0,
+        "f1": 17.52
+      },
+      "Constraint": {
+        "coverage": 47.54,
+        "precision": 3.7,
+        "recall": 2.98,
+        "f1": 2.94
+      }
+    }
+  },
+  {
+    "name": "minimax-m4",
+    "displayName": "MiniMax-M4",
+    "lab": "minimax",
+    "effort": "max",
+    "harness": "Claude Code",
+    "key": "minimax-m4",
+    "turns": 51.5,
+    "tokens": 4.28,
+    "cost": 2.02107159,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.2980935,
+        "tokens": 2.68681775,
+        "turns": 39.0
+      },
+      "P50": {
+        "cost": 1.799912,
+        "tokens": 3.66795,
+        "turns": 47.0
+      },
+      "P95": {
+        "cost": 3.8716545,
+        "tokens": 8.0228394,
+        "turns": 87.1
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.2313915857605178,
+      "tools": [
+        {
+          "name": "Agent",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "Bash",
+          "callsPerTask": 16.623333333333335
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 1.4633333333333334
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.10333333333333333
+        },
+        {
+          "name": "Other",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 11.226666666666667
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.1
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 0.14333333333333334
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 2.96
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 1.9833333333333334
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.37
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 1.1
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 1.8
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.12666666666666668
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.68
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.32
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 19.046666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 2.3066666666666666
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 1.4666666666666666
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.17
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.013333333333333334
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 73.33333333333333,
+        "missed": 92.66666666666667,
+        "uncovered": 68.0
+      },
+      "Correctness": {
+        "detected": 28.0,
+        "missed": 39.0,
+        "uncovered": 26.0
+      },
+      "Constraint": {
+        "detected": 6.666666666666667,
+        "missed": 26.0,
+        "uncovered": 88.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 77.18
+      },
+      "precision": {
+        "value": 24.87
+      },
+      "recall": {
+        "value": 22.49
+      },
+      "f1": {
+        "value": 21.6
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 84.63,
+        "precision": 22.84,
+        "recall": 31.52,
+        "f1": 22.47
+      },
+      "Correctness": {
+        "coverage": 79.73,
+        "precision": 19.47,
+        "recall": 28.14,
+        "f1": 18.4
+      },
+      "Constraint": {
+        "coverage": 49.02,
+        "precision": 6.04,
+        "recall": 4.46,
+        "f1": 4.54
+      }
+    }
+  },
+  {
+    "name": "qwen4-max",
+    "displayName": "Qwen4 Max",
+    "lab": "qwen",
+    "effort": "xhigh",
+    "harness": "Claude Code",
+    "key": "qwen4-max",
+    "turns": 104.92,
+    "tokens": 9.4,
+    "cost": 2.07873011,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.14551075,
+        "tokens": 4.76124275,
+        "turns": 62.0
+      },
+      "P50": {
+        "cost": 1.5774845,
+        "tokens": 6.8474865,
+        "turns": 87.5
+      },
+      "P95": {
+        "cost": 4.9747743,
+        "tokens": 23.2691029,
+        "turns": 218.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.331342335186656,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 32.42
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 2.1866666666666665
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.24333333333333335
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 12.393333333333333
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 3.5833333333333335
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 7.09
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 4.546666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 24.36
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.21666666666666667
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.5266666666666666
+        },
+        {
+          "name": "browser_drag",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 17.006666666666668
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 2.08
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 3.23
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.05
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.2
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 4.763333333333334
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 1.12
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.21666666666666667
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 16.75
+        },
+        {
+          "name": "browser_select_option",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 2.8133333333333335
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.16
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.13
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 3.1133333333333333
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.3
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 65.0,
+        "missed": 104.66666666666667,
+        "uncovered": 64.33333333333333
+      },
+      "Correctness": {
+        "detected": 23.0,
+        "missed": 45.333333333333336,
+        "uncovered": 24.666666666666668
+      },
+      "Constraint": {
+        "detected": 2.6666666666666665,
+        "missed": 28.666666666666668,
+        "uncovered": 89.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 77.59
+      },
+      "precision": {
+        "value": 24.57
+      },
+      "recall": {
+        "value": 18.23
+      },
+      "f1": {
+        "value": 18.92
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 85.48,
+        "precision": 24.26,
+        "recall": 27.86,
+        "f1": 21.67
+      },
+      "Correctness": {
+        "coverage": 80.71,
+        "precision": 17.09,
+        "recall": 22.4,
+        "f1": 15.57
+      },
+      "Constraint": {
+        "coverage": 47.36,
+        "precision": 1.85,
+        "recall": 1.72,
+        "f1": 1.65
+      }
+    }
+  },
+  {
+    "name": "claude-opus-5.5",
+    "displayName": "Claude Opus 5.5",
+    "lab": "claude",
+    "effort": "high",
+    "harness": "Claude Code",
+    "key": "claude-opus-5.5-high",
+    "turns": 37.52,
+    "tokens": 3.09,
+    "cost": 1.7508153899999999,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 1.18995575,
+        "tokens": 1.7619255,
+        "turns": 26.0
+      },
+      "P50": {
+        "cost": 1.5922025,
+        "tokens": 2.6901505,
+        "turns": 35.0
+      },
+      "P95": {
+        "cost": 2.95472225,
+        "tokens": 6.01511595,
+        "turns": 63.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.1084754797441365,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 13.006666666666666
+        },
+        {
+          "name": "Edit",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "Glob",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.023333333333333334
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 3.756666666666667
+        },
+        {
+          "name": "TaskCreate",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "TaskOutput",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "TaskUpdate",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 1.18
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 0.6466666666666666
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.41
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.4166666666666667
+        },
+        {
+          "name": "browser_drop",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_emulate_media",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.3
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.05333333333333334
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.06
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.12
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.06666666666666667
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.1033333333333333
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.09333333333333334
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 17.8
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 1.29
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 1.01
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_wait_for",
+          "callsPerTask": 0.03333333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 81.33333333333333,
+        "missed": 89.0,
+        "uncovered": 63.666666666666664
+      },
+      "Correctness": {
+        "detected": 32.666666666666664,
+        "missed": 34.0,
+        "uncovered": 26.333333333333332
+      },
+      "Constraint": {
+        "detected": 16.666666666666668,
+        "missed": 24.666666666666668,
+        "uncovered": 79.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 78.62
+      },
+      "precision": {
+        "value": 30.31
+      },
+      "recall": {
+        "value": 27.82
+      },
+      "f1": {
+        "value": 26.32
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 85.43,
+        "precision": 25.42,
+        "recall": 37.15,
+        "f1": 25.23
+      },
+      "Correctness": {
+        "coverage": 80.74,
+        "precision": 22.31,
+        "recall": 33.56,
+        "f1": 21.25
+      },
+      "Constraint": {
+        "coverage": 51.47,
+        "precision": 16.94,
+        "recall": 11.62,
+        "f1": 12.46
+      }
+    }
+  },
+  {
+    "name": "claude-opus-5.5",
+    "displayName": "Claude Opus 5.5",
+    "lab": "claude",
+    "effort": "medium",
+    "harness": "Claude Code",
+    "key": "claude-opus-5.5-medium",
+    "turns": 25.85,
+    "tokens": 1.76,
+    "cost": 1.1468369533333334,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.841263,
+        "tokens": 1.129306,
+        "turns": 19.0
+      },
+      "P50": {
+        "cost": 1.0743215,
+        "tokens": 1.5256,
+        "turns": 24.0
+      },
+      "P95": {
+        "cost": 1.989267,
+        "tokens": 3.604026,
+        "turns": 46.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0648530170190822,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 8.5
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 2.08
+        },
+        {
+          "name": "TaskStop",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 0.27
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 0.31
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.15666666666666668
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.29333333333333333
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.23333333333333334
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.04666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.07666666666666666
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.0766666666666667
+        },
+        {
+          "name": "browser_network_requests",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.06
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 13.006666666666666
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 1.0166666666666666
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.33666666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 79.66666666666667,
+        "missed": 89.66666666666667,
+        "uncovered": 64.66666666666667
+      },
+      "Correctness": {
+        "detected": 29.0,
+        "missed": 37.333333333333336,
+        "uncovered": 26.666666666666668
+      },
+      "Constraint": {
+        "detected": 15.0,
+        "missed": 27.333333333333332,
+        "uncovered": 78.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 78.83
+      },
+      "precision": {
+        "value": 30.56
+      },
+      "recall": {
+        "value": 26.25
+      },
+      "f1": {
+        "value": 25.95
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 85.64,
+        "precision": 26.95,
+        "recall": 34.86,
+        "f1": 25.64
+      },
+      "Correctness": {
+        "coverage": 79.74,
+        "precision": 19.04,
+        "recall": 28.87,
+        "f1": 18.11
+      },
+      "Constraint": {
+        "coverage": 53.21,
+        "precision": 15.49,
+        "recall": 10.77,
+        "f1": 11.55
+      }
+    }
+  },
+  {
+    "name": "claude-opus-5.5",
+    "displayName": "Claude Opus 5.5",
+    "lab": "claude",
+    "effort": "low",
+    "harness": "Claude Code",
+    "key": "claude-opus-5.5-low",
+    "turns": 20.04,
+    "tokens": 0.96,
+    "cost": 0.63300831,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.46751575,
+        "tokens": 0.61623875,
+        "turns": 14.0
+      },
+      "P50": {
+        "cost": 0.6132565,
+        "tokens": 0.8738865,
+        "turns": 19.0
+      },
+      "P95": {
+        "cost": 1.05328015,
+        "tokens": 1.80490205,
+        "turns": 34.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0169660678642714,
+      "tools": [
+        {
+          "name": "Bash",
+          "callsPerTask": 6.156666666666666
+        },
+        {
+          "name": "Grep",
+          "callsPerTask": 0.02666666666666667
+        },
+        {
+          "name": "Read",
+          "callsPerTask": 0.36333333333333334
+        },
+        {
+          "name": "Write",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 0.5466666666666666
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.043333333333333335
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.08333333333333333
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.03333333333333333
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.06333333333333334
+        },
+        {
+          "name": "browser_handle_dialog",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.1366666666666667
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 10.4
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 1.3666666666666667
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.11
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.006666666666666667
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 60.666666666666664,
+        "missed": 100.66666666666667,
+        "uncovered": 72.66666666666667
+      },
+      "Correctness": {
+        "detected": 27.0,
+        "missed": 32.0,
+        "uncovered": 34.0
+      },
+      "Constraint": {
+        "detected": 12.666666666666666,
+        "missed": 20.666666666666668,
+        "uncovered": 87.66666666666667
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 73.72
+      },
+      "precision": {
+        "value": 31.55
+      },
+      "recall": {
+        "value": 21.27
+      },
+      "f1": {
+        "value": 22.79
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 82.32,
+        "precision": 24.7,
+        "recall": 27.5,
+        "f1": 21.65
+      },
+      "Correctness": {
+        "coverage": 71.51,
+        "precision": 20.81,
+        "recall": 26.09,
+        "f1": 18.45
+      },
+      "Constraint": {
+        "coverage": 44.7,
+        "precision": 11.81,
+        "recall": 9.26,
+        "f1": 9.48
+      }
+    }
+  },
+  {
+    "name": "gpt-6.2-sol",
+    "displayName": "GPT-6.2 Sol",
+    "lab": "openai",
+    "effort": "high",
+    "harness": "Codex CLI",
+    "key": "gpt-6.2-sol-high",
+    "turns": 36.49,
+    "tokens": 1.11,
+    "cost": 0.6990288633333334,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.59134575,
+        "tokens": 0.820811,
+        "turns": 31.0
+      },
+      "P50": {
+        "cost": 0.6955545,
+        "tokens": 1.0715245,
+        "turns": 36.0
+      },
+      "P95": {
+        "cost": 0.97427325,
+        "tokens": 1.8141484,
+        "turns": 50.05
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.072629270966563,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 4.35
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 1.13
+        },
+        {
+          "name": "browser_close",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.03666666666666667
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.29
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.17
+        },
+        {
+          "name": "browser_hover",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.0166666666666666
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.03
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 3.8833333333333333
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 2.4766666666666666
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "browser_take_screenshot",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 14.893333333333333
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 4.826666666666667
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.05333333333333334
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 5.8966666666666665
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 104.33333333333333,
+        "missed": 64.66666666666667,
+        "uncovered": 65.0
+      },
+      "Correctness": {
+        "detected": 41.666666666666664,
+        "missed": 27.0,
+        "uncovered": 24.333333333333332
+      },
+      "Constraint": {
+        "detected": 15.333333333333334,
+        "missed": 17.333333333333332,
+        "uncovered": 88.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 75.59
+      },
+      "precision": {
+        "value": 26.48
+      },
+      "recall": {
+        "value": 33.79
+      },
+      "f1": {
+        "value": 27.87
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 83.38,
+        "precision": 24.2,
+        "recall": 43.5,
+        "f1": 26.53
+      },
+      "Correctness": {
+        "coverage": 80.76,
+        "precision": 24.14,
+        "recall": 42.94,
+        "f1": 24.41
+      },
+      "Constraint": {
+        "coverage": 41.76,
+        "precision": 12.95,
+        "recall": 10.77,
+        "f1": 10.29
+      }
+    }
+  },
+  {
+    "name": "gpt-6.2-sol",
+    "displayName": "GPT-6.2 Sol",
+    "lab": "openai",
+    "effort": "medium",
+    "harness": "Codex CLI",
+    "key": "gpt-6.2-sol-medium",
+    "turns": 31.88,
+    "tokens": 0.83,
+    "cost": 0.56062714,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.47462025,
+        "tokens": 0.63347875,
+        "turns": 28.0
+      },
+      "P50": {
+        "cost": 0.5486715,
+        "tokens": 0.7894965,
+        "turns": 31.0
+      },
+      "P95": {
+        "cost": 0.7817131,
+        "tokens": 1.30282155,
+        "turns": 43.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 1.0023000522739154,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 3.98
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 0.7066666666666667
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.20666666666666667
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "browser_fill_form",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.15333333333333332
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.01
+        },
+        {
+          "name": "browser_navigate_back",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.013333333333333334
+        },
+        {
+          "name": "browser_resize",
+          "callsPerTask": 0.0033333333333333335
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 3.03
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 1.91
+        },
+        {
+          "name": "browser_type",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 11.986666666666666
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 4.2
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.02
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 4.693333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 93.66666666666667,
+        "missed": 69.33333333333333,
+        "uncovered": 71.0
+      },
+      "Correctness": {
+        "detected": 42.0,
+        "missed": 25.666666666666668,
+        "uncovered": 25.333333333333332
+      },
+      "Constraint": {
+        "detected": 9.333333333333334,
+        "missed": 15.666666666666666,
+        "uncovered": 96.0
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 72.95
+      },
+      "precision": {
+        "value": 28.31
+      },
+      "recall": {
+        "value": 30.85
+      },
+      "f1": {
+        "value": 27.36
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 81.88,
+        "precision": 24.86,
+        "recall": 40.04,
+        "f1": 25.91
+      },
+      "Correctness": {
+        "coverage": 78.37,
+        "precision": 26.31,
+        "recall": 43.03,
+        "f1": 26.0
+      },
+      "Constraint": {
+        "coverage": 36.92,
+        "precision": 10.81,
+        "recall": 7.15,
+        "f1": 7.55
+      }
+    }
+  },
+  {
+    "name": "gpt-6.2-sol",
+    "displayName": "GPT-6.2 Sol",
+    "lab": "openai",
+    "effort": "low",
+    "harness": "Codex CLI",
+    "key": "gpt-6.2-sol-low",
+    "turns": 26.27,
+    "tokens": 0.52,
+    "cost": 0.39022487666666666,
+    "trials": 3,
+    "percentiles": {
+      "P25": {
+        "cost": 0.31533325,
+        "tokens": 0.373536,
+        "turns": 21.0
+      },
+      "P50": {
+        "cost": 0.3732315,
+        "tokens": 0.465149,
+        "turns": 25.0
+      },
+      "P95": {
+        "cost": 0.5747491,
+        "tokens": 0.9029632,
+        "turns": 39.0
+      }
+    },
+    "toolUsage": {
+      "callsPerTurn": 0.9621875396523284,
+      "tools": [
+        {
+          "name": "apply_patch",
+          "callsPerTask": 3.3766666666666665
+        },
+        {
+          "name": "browser_click",
+          "callsPerTask": 0.5266666666666666
+        },
+        {
+          "name": "browser_console_messages",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_evaluate",
+          "callsPerTask": 0.22
+        },
+        {
+          "name": "browser_file_upload",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_find",
+          "callsPerTask": 0.14
+        },
+        {
+          "name": "browser_navigate",
+          "callsPerTask": 1.0133333333333334
+        },
+        {
+          "name": "browser_press_key",
+          "callsPerTask": 0.01
+        },
+        {
+          "name": "browser_run_code_unsafe",
+          "callsPerTask": 2.683333333333333
+        },
+        {
+          "name": "browser_snapshot",
+          "callsPerTask": 1.4833333333333334
+        },
+        {
+          "name": "browser_tabs",
+          "callsPerTask": 0.006666666666666667
+        },
+        {
+          "name": "exec_command",
+          "callsPerTask": 9.353333333333333
+        },
+        {
+          "name": "update_plan",
+          "callsPerTask": 3.993333333333333
+        },
+        {
+          "name": "view_image",
+          "callsPerTask": 0.016666666666666666
+        },
+        {
+          "name": "write_stdin",
+          "callsPerTask": 2.433333333333333
+        }
+      ]
+    },
+    "defects": {
+      "Completeness": {
+        "detected": 73.66666666666667,
+        "missed": 80.0,
+        "uncovered": 80.33333333333333
+      },
+      "Correctness": {
+        "detected": 28.333333333333332,
+        "missed": 27.0,
+        "uncovered": 37.666666666666664
+      },
+      "Constraint": {
+        "detected": 3.3333333333333335,
+        "missed": 12.333333333333334,
+        "uncovered": 105.33333333333333
+      }
+    },
+    "scores": {
+      "coverage": {
+        "value": 65.05
+      },
+      "precision": {
+        "value": 26.08
+      },
+      "recall": {
+        "value": 22.46
+      },
+      "f1": {
+        "value": 21.52
+      }
+    },
+    "dimensions": {
+      "Completeness": {
+        "coverage": 77.03,
+        "precision": 24.1,
+        "recall": 31.74,
+        "f1": 22.82
+      },
+      "Correctness": {
+        "coverage": 67.0,
+        "precision": 21.11,
+        "recall": 30.05,
+        "f1": 19.73
+      },
+      "Constraint": {
+        "coverage": 23.86,
+        "precision": 4.76,
+        "recall": 3.22,
+        "f1": 3.49
+      }
+    }
+  }
+]

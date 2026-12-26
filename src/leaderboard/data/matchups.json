@@ -1,0 +1,1892 @@
+{
+  "claude-fable-5.2:claude-opus-5": [
+    62.0,
+    15.0,
+    23.0
+  ],
+  "claude-fable-5.2:claude-opus-5.5": [
+    49.0,
+    12.0,
+    39.0
+  ],
+  "claude-fable-5.2:claude-opus-5.5-high": [
+    59.0,
+    15.0,
+    26.0
+  ],
+  "claude-fable-5.2:claude-opus-5.5-low": [
+    65.0,
+    13.0,
+    22.0
+  ],
+  "claude-fable-5.2:claude-opus-5.5-medium": [
+    54.0,
+    13.0,
+    33.0
+  ],
+  "claude-fable-5.2:deepseek-v4-pro": [
+    85.0,
+    15.0,
+    0.0
+  ],
+  "claude-fable-5.2:deepseek-v4.1-flash-1017": [
+    70.0,
+    15.0,
+    15.0
+  ],
+  "claude-fable-5.2:deepseek-v4.1-flash-1214": [
+    66.0,
+    16.0,
+    18.0
+  ],
+  "claude-fable-5.2:gemini-4-neon": [
+    55.0,
+    10.0,
+    35.0
+  ],
+  "claude-fable-5.2:glm-5.2": [
+    79.0,
+    15.0,
+    6.0
+  ],
+  "claude-fable-5.2:glm-5.3": [
+    70.0,
+    16.0,
+    14.0
+  ],
+  "claude-fable-5.2:glm-5.3-flash": [
+    73.0,
+    15.0,
+    12.0
+  ],
+  "claude-fable-5.2:gpt-6-astra": [
+    62.0,
+    9.0,
+    29.0
+  ],
+  "claude-fable-5.2:gpt-6.1-sol": [
+    55.0,
+    10.0,
+    35.0
+  ],
+  "claude-fable-5.2:gpt-6.2-astra": [
+    48.0,
+    9.0,
+    43.0
+  ],
+  "claude-fable-5.2:gpt-6.2-sol": [
+    56.0,
+    9.0,
+    35.0
+  ],
+  "claude-fable-5.2:gpt-6.2-sol-high": [
+    58.0,
+    10.0,
+    32.0
+  ],
+  "claude-fable-5.2:gpt-6.2-sol-low": [
+    69.0,
+    14.0,
+    17.0
+  ],
+  "claude-fable-5.2:gpt-6.2-sol-medium": [
+    53.0,
+    13.0,
+    34.0
+  ],
+  "claude-fable-5.2:kimi-k3": [
+    76.0,
+    14.0,
+    10.0
+  ],
+  "claude-fable-5.2:kimi-k3.1-pro": [
+    66.0,
+    12.0,
+    22.0
+  ],
+  "claude-fable-5.2:minimax-m4": [
+    67.0,
+    15.0,
+    18.0
+  ],
+  "claude-fable-5.2:qwen3.7-max": [
+    84.0,
+    14.0,
+    2.0
+  ],
+  "claude-fable-5.2:qwen3.8-27b": [
+    76.0,
+    14.0,
+    10.0
+  ],
+  "claude-fable-5.2:qwen3.8-flash": [
+    75.0,
+    15.0,
+    10.0
+  ],
+  "claude-fable-5.2:qwen3.8-max-0902": [
+    71.0,
+    14.0,
+    15.0
+  ],
+  "claude-fable-5.2:qwen4-max": [
+    71.0,
+    13.0,
+    16.0
+  ],
+  "claude-opus-5:claude-opus-5.5": [
+    23.0,
+    15.0,
+    62.0
+  ],
+  "claude-opus-5:claude-opus-5.5-high": [
+    25.0,
+    25.0,
+    50.0
+  ],
+  "claude-opus-5:claude-opus-5.5-low": [
+    33.0,
+    26.0,
+    41.0
+  ],
+  "claude-opus-5:claude-opus-5.5-medium": [
+    31.0,
+    29.0,
+    40.0
+  ],
+  "claude-opus-5:deepseek-v4-pro": [
+    66.0,
+    33.0,
+    1.0
+  ],
+  "claude-opus-5:deepseek-v4.1-flash-1017": [
+    45.0,
+    36.0,
+    19.0
+  ],
+  "claude-opus-5:deepseek-v4.1-flash-1214": [
+    40.0,
+    31.0,
+    29.0
+  ],
+  "claude-opus-5:gemini-4-neon": [
+    30.0,
+    15.0,
+    55.0
+  ],
+  "claude-opus-5:glm-5.2": [
+    59.0,
+    36.0,
+    5.0
+  ],
+  "claude-opus-5:glm-5.3": [
+    49.0,
+    34.0,
+    17.0
+  ],
+  "claude-opus-5:glm-5.3-flash": [
+    46.0,
+    37.0,
+    17.0
+  ],
+  "claude-opus-5:gpt-6-astra": [
+    36.0,
+    12.0,
+    52.0
+  ],
+  "claude-opus-5:gpt-6.1-sol": [
+    29.0,
+    15.0,
+    56.0
+  ],
+  "claude-opus-5:gpt-6.2-astra": [
+    31.0,
+    9.0,
+    60.0
+  ],
+  "claude-opus-5:gpt-6.2-sol": [
+    33.0,
+    13.0,
+    54.0
+  ],
+  "claude-opus-5:gpt-6.2-sol-high": [
+    37.0,
+    16.0,
+    47.0
+  ],
+  "claude-opus-5:gpt-6.2-sol-low": [
+    43.0,
+    24.0,
+    33.0
+  ],
+  "claude-opus-5:gpt-6.2-sol-medium": [
+    36.0,
+    16.0,
+    48.0
+  ],
+  "claude-opus-5:kimi-k3": [
+    49.0,
+    35.0,
+    16.0
+  ],
+  "claude-opus-5:kimi-k3.1-pro": [
+    38.0,
+    26.0,
+    36.0
+  ],
+  "claude-opus-5:minimax-m4": [
+    40.0,
+    27.0,
+    33.0
+  ],
+  "claude-opus-5:qwen3.7-max": [
+    61.0,
+    36.0,
+    3.0
+  ],
+  "claude-opus-5:qwen3.8-27b": [
+    48.0,
+    35.0,
+    17.0
+  ],
+  "claude-opus-5:qwen3.8-flash": [
+    44.0,
+    35.0,
+    21.0
+  ],
+  "claude-opus-5:qwen3.8-max-0902": [
+    44.0,
+    34.0,
+    22.0
+  ],
+  "claude-opus-5:qwen4-max": [
+    39.0,
+    33.0,
+    28.0
+  ],
+  "claude-opus-5.5:claude-opus-5.5-high": [
+    50.0,
+    17.0,
+    33.0
+  ],
+  "claude-opus-5.5:claude-opus-5.5-low": [
+    63.0,
+    12.0,
+    25.0
+  ],
+  "claude-opus-5.5:claude-opus-5.5-medium": [
+    56.0,
+    15.0,
+    29.0
+  ],
+  "claude-opus-5.5:deepseek-v4-pro": [
+    85.0,
+    15.0,
+    0.0
+  ],
+  "claude-opus-5.5:deepseek-v4.1-flash-1017": [
+    68.0,
+    16.0,
+    16.0
+  ],
+  "claude-opus-5.5:deepseek-v4.1-flash-1214": [
+    61.0,
+    17.0,
+    22.0
+  ],
+  "claude-opus-5.5:gemini-4-neon": [
+    49.0,
+    12.0,
+    39.0
+  ],
+  "claude-opus-5.5:glm-5.2": [
+    78.0,
+    16.0,
+    6.0
+  ],
+  "claude-opus-5.5:glm-5.3": [
+    67.0,
+    16.0,
+    17.0
+  ],
+  "claude-opus-5.5:glm-5.3-flash": [
+    71.0,
+    14.0,
+    15.0
+  ],
+  "claude-opus-5.5:gpt-6-astra": [
+    55.0,
+    10.0,
+    35.0
+  ],
+  "claude-opus-5.5:gpt-6.1-sol": [
+    49.0,
+    9.0,
+    42.0
+  ],
+  "claude-opus-5.5:gpt-6.2-astra": [
+    47.0,
+    7.0,
+    46.0
+  ],
+  "claude-opus-5.5:gpt-6.2-sol": [
+    49.0,
+    9.0,
+    42.0
+  ],
+  "claude-opus-5.5:gpt-6.2-sol-high": [
+    54.0,
+    10.0,
+    36.0
+  ],
+  "claude-opus-5.5:gpt-6.2-sol-low": [
+    64.0,
+    16.0,
+    20.0
+  ],
+  "claude-opus-5.5:gpt-6.2-sol-medium": [
+    54.0,
+    9.0,
+    37.0
+  ],
+  "claude-opus-5.5:kimi-k3": [
+    74.0,
+    15.0,
+    11.0
+  ],
+  "claude-opus-5.5:kimi-k3.1-pro": [
+    63.0,
+    12.0,
+    25.0
+  ],
+  "claude-opus-5.5:minimax-m4": [
+    64.0,
+    14.0,
+    22.0
+  ],
+  "claude-opus-5.5:qwen3.7-max": [
+    84.0,
+    13.0,
+    3.0
+  ],
+  "claude-opus-5.5:qwen3.8-27b": [
+    75.0,
+    14.0,
+    11.0
+  ],
+  "claude-opus-5.5:qwen3.8-flash": [
+    68.0,
+    18.0,
+    14.0
+  ],
+  "claude-opus-5.5:qwen3.8-max-0902": [
+    69.0,
+    16.0,
+    15.0
+  ],
+  "claude-opus-5.5:qwen4-max": [
+    66.0,
+    16.0,
+    18.0
+  ],
+  "claude-opus-5.5-high:claude-opus-5.5-low": [
+    55.0,
+    20.0,
+    25.0
+  ],
+  "claude-opus-5.5-high:claude-opus-5.5-medium": [
+    38.0,
+    26.0,
+    36.0
+  ],
+  "claude-opus-5.5-high:deepseek-v4-pro": [
+    77.0,
+    23.0,
+    0.0
+  ],
+  "claude-opus-5.5-high:deepseek-v4.1-flash-1017": [
+    62.0,
+    24.0,
+    14.0
+  ],
+  "claude-opus-5.5-high:deepseek-v4.1-flash-1214": [
+    52.0,
+    21.0,
+    27.0
+  ],
+  "claude-opus-5.5-high:gemini-4-neon": [
+    36.0,
+    13.0,
+    51.0
+  ],
+  "claude-opus-5.5-high:glm-5.2": [
+    71.0,
+    24.0,
+    5.0
+  ],
+  "claude-opus-5.5-high:glm-5.3": [
+    59.0,
+    26.0,
+    15.0
+  ],
+  "claude-opus-5.5-high:glm-5.3-flash": [
+    62.0,
+    23.0,
+    15.0
+  ],
+  "claude-opus-5.5-high:gpt-6-astra": [
+    41.0,
+    10.0,
+    49.0
+  ],
+  "claude-opus-5.5-high:gpt-6.1-sol": [
+    38.0,
+    11.0,
+    51.0
+  ],
+  "claude-opus-5.5-high:gpt-6.2-astra": [
+    35.0,
+    6.0,
+    59.0
+  ],
+  "claude-opus-5.5-high:gpt-6.2-sol": [
+    39.0,
+    9.0,
+    52.0
+  ],
+  "claude-opus-5.5-high:gpt-6.2-sol-high": [
+    44.0,
+    13.0,
+    43.0
+  ],
+  "claude-opus-5.5-high:gpt-6.2-sol-low": [
+    49.0,
+    20.0,
+    31.0
+  ],
+  "claude-opus-5.5-high:gpt-6.2-sol-medium": [
+    40.0,
+    11.0,
+    49.0
+  ],
+  "claude-opus-5.5-high:kimi-k3": [
+    64.0,
+    23.0,
+    13.0
+  ],
+  "claude-opus-5.5-high:kimi-k3.1-pro": [
+    49.0,
+    16.0,
+    35.0
+  ],
+  "claude-opus-5.5-high:minimax-m4": [
+    51.0,
+    21.0,
+    28.0
+  ],
+  "claude-opus-5.5-high:qwen3.7-max": [
+    74.0,
+    21.0,
+    5.0
+  ],
+  "claude-opus-5.5-high:qwen3.8-27b": [
+    64.0,
+    23.0,
+    13.0
+  ],
+  "claude-opus-5.5-high:qwen3.8-flash": [
+    62.0,
+    23.0,
+    15.0
+  ],
+  "claude-opus-5.5-high:qwen3.8-max-0902": [
+    55.0,
+    24.0,
+    21.0
+  ],
+  "claude-opus-5.5-high:qwen4-max": [
+    52.0,
+    24.0,
+    24.0
+  ],
+  "claude-opus-5.5-low:claude-opus-5.5-medium": [
+    31.0,
+    25.0,
+    44.0
+  ],
+  "claude-opus-5.5-low:deepseek-v4-pro": [
+    66.0,
+    33.0,
+    1.0
+  ],
+  "claude-opus-5.5-low:deepseek-v4.1-flash-1017": [
+    48.0,
+    30.0,
+    22.0
+  ],
+  "claude-opus-5.5-low:deepseek-v4.1-flash-1214": [
+    40.0,
+    28.0,
+    32.0
+  ],
+  "claude-opus-5.5-low:gemini-4-neon": [
+    30.0,
+    15.0,
+    55.0
+  ],
+  "claude-opus-5.5-low:glm-5.2": [
+    60.0,
+    32.0,
+    8.0
+  ],
+  "claude-opus-5.5-low:glm-5.3": [
+    49.0,
+    30.0,
+    21.0
+  ],
+  "claude-opus-5.5-low:glm-5.3-flash": [
+    50.0,
+    31.0,
+    19.0
+  ],
+  "claude-opus-5.5-low:gpt-6-astra": [
+    31.0,
+    12.0,
+    57.0
+  ],
+  "claude-opus-5.5-low:gpt-6.1-sol": [
+    28.0,
+    15.0,
+    57.0
+  ],
+  "claude-opus-5.5-low:gpt-6.2-astra": [
+    29.0,
+    11.0,
+    60.0
+  ],
+  "claude-opus-5.5-low:gpt-6.2-sol": [
+    33.0,
+    13.0,
+    54.0
+  ],
+  "claude-opus-5.5-low:gpt-6.2-sol-high": [
+    34.0,
+    14.0,
+    52.0
+  ],
+  "claude-opus-5.5-low:gpt-6.2-sol-low": [
+    42.0,
+    24.0,
+    34.0
+  ],
+  "claude-opus-5.5-low:gpt-6.2-sol-medium": [
+    35.0,
+    14.0,
+    51.0
+  ],
+  "claude-opus-5.5-low:kimi-k3": [
+    55.0,
+    29.0,
+    16.0
+  ],
+  "claude-opus-5.5-low:kimi-k3.1-pro": [
+    37.0,
+    22.0,
+    41.0
+  ],
+  "claude-opus-5.5-low:minimax-m4": [
+    41.0,
+    25.0,
+    34.0
+  ],
+  "claude-opus-5.5-low:qwen3.7-max": [
+    68.0,
+    31.0,
+    1.0
+  ],
+  "claude-opus-5.5-low:qwen3.8-27b": [
+    55.0,
+    28.0,
+    17.0
+  ],
+  "claude-opus-5.5-low:qwen3.8-flash": [
+    45.0,
+    30.0,
+    25.0
+  ],
+  "claude-opus-5.5-low:qwen3.8-max-0902": [
+    44.0,
+    29.0,
+    27.0
+  ],
+  "claude-opus-5.5-low:qwen4-max": [
+    45.0,
+    25.0,
+    30.0
+  ],
+  "claude-opus-5.5-medium:deepseek-v4-pro": [
+    69.0,
+    30.0,
+    1.0
+  ],
+  "claude-opus-5.5-medium:deepseek-v4.1-flash-1017": [
+    47.0,
+    35.0,
+    18.0
+  ],
+  "claude-opus-5.5-medium:deepseek-v4.1-flash-1214": [
+    43.0,
+    28.0,
+    29.0
+  ],
+  "claude-opus-5.5-medium:gemini-4-neon": [
+    39.0,
+    15.0,
+    46.0
+  ],
+  "claude-opus-5.5-medium:glm-5.2": [
+    60.0,
+    32.0,
+    8.0
+  ],
+  "claude-opus-5.5-medium:glm-5.3": [
+    48.0,
+    31.0,
+    21.0
+  ],
+  "claude-opus-5.5-medium:glm-5.3-flash": [
+    52.0,
+    29.0,
+    19.0
+  ],
+  "claude-opus-5.5-medium:gpt-6-astra": [
+    41.0,
+    12.0,
+    47.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.1-sol": [
+    41.0,
+    12.0,
+    47.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.2-astra": [
+    35.0,
+    9.0,
+    56.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.2-sol": [
+    42.0,
+    9.0,
+    49.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.2-sol-high": [
+    38.0,
+    15.0,
+    47.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.2-sol-low": [
+    49.0,
+    25.0,
+    26.0
+  ],
+  "claude-opus-5.5-medium:gpt-6.2-sol-medium": [
+    41.0,
+    14.0,
+    45.0
+  ],
+  "claude-opus-5.5-medium:kimi-k3": [
+    55.0,
+    31.0,
+    14.0
+  ],
+  "claude-opus-5.5-medium:kimi-k3.1-pro": [
+    47.0,
+    21.0,
+    32.0
+  ],
+  "claude-opus-5.5-medium:minimax-m4": [
+    47.0,
+    25.0,
+    28.0
+  ],
+  "claude-opus-5.5-medium:qwen3.7-max": [
+    67.0,
+    29.0,
+    4.0
+  ],
+  "claude-opus-5.5-medium:qwen3.8-27b": [
+    54.0,
+    31.0,
+    15.0
+  ],
+  "claude-opus-5.5-medium:qwen3.8-flash": [
+    51.0,
+    34.0,
+    15.0
+  ],
+  "claude-opus-5.5-medium:qwen3.8-max-0902": [
+    47.0,
+    29.0,
+    24.0
+  ],
+  "claude-opus-5.5-medium:qwen4-max": [
+    47.0,
+    27.0,
+    26.0
+  ],
+  "deepseek-v4-pro:deepseek-v4.1-flash-1017": [
+    4.0,
+    45.0,
+    51.0
+  ],
+  "deepseek-v4-pro:deepseek-v4.1-flash-1214": [
+    3.0,
+    42.0,
+    55.0
+  ],
+  "deepseek-v4-pro:gemini-4-neon": [
+    0.0,
+    15.0,
+    85.0
+  ],
+  "deepseek-v4-pro:glm-5.2": [
+    8.0,
+    64.0,
+    28.0
+  ],
+  "deepseek-v4-pro:glm-5.3": [
+    4.0,
+    43.0,
+    53.0
+  ],
+  "deepseek-v4-pro:glm-5.3-flash": [
+    3.0,
+    49.0,
+    48.0
+  ],
+  "deepseek-v4-pro:gpt-6-astra": [
+    1.0,
+    14.0,
+    85.0
+  ],
+  "deepseek-v4-pro:gpt-6.1-sol": [
+    1.0,
+    15.0,
+    84.0
+  ],
+  "deepseek-v4-pro:gpt-6.2-astra": [
+    0.0,
+    12.0,
+    88.0
+  ],
+  "deepseek-v4-pro:gpt-6.2-sol": [
+    0.0,
+    13.0,
+    87.0
+  ],
+  "deepseek-v4-pro:gpt-6.2-sol-high": [
+    0.0,
+    17.0,
+    83.0
+  ],
+  "deepseek-v4-pro:gpt-6.2-sol-low": [
+    2.0,
+    35.0,
+    63.0
+  ],
+  "deepseek-v4-pro:gpt-6.2-sol-medium": [
+    1.0,
+    17.0,
+    82.0
+  ],
+  "deepseek-v4-pro:kimi-k3": [
+    5.0,
+    56.0,
+    39.0
+  ],
+  "deepseek-v4-pro:kimi-k3.1-pro": [
+    2.0,
+    26.0,
+    72.0
+  ],
+  "deepseek-v4-pro:minimax-m4": [
+    3.0,
+    36.0,
+    61.0
+  ],
+  "deepseek-v4-pro:qwen3.7-max": [
+    12.0,
+    77.0,
+    11.0
+  ],
+  "deepseek-v4-pro:qwen3.8-27b": [
+    5.0,
+    48.0,
+    47.0
+  ],
+  "deepseek-v4-pro:qwen3.8-flash": [
+    7.0,
+    47.0,
+    46.0
+  ],
+  "deepseek-v4-pro:qwen3.8-max-0902": [
+    3.0,
+    40.0,
+    57.0
+  ],
+  "deepseek-v4-pro:qwen4-max": [
+    2.0,
+    41.0,
+    57.0
+  ],
+  "deepseek-v4.1-flash-1017:deepseek-v4.1-flash-1214": [
+    19.0,
+    40.0,
+    41.0
+  ],
+  "deepseek-v4.1-flash-1017:gemini-4-neon": [
+    20.0,
+    16.0,
+    64.0
+  ],
+  "deepseek-v4.1-flash-1017:glm-5.2": [
+    41.0,
+    50.0,
+    9.0
+  ],
+  "deepseek-v4.1-flash-1017:glm-5.3": [
+    25.0,
+    45.0,
+    30.0
+  ],
+  "deepseek-v4.1-flash-1017:glm-5.3-flash": [
+    28.0,
+    48.0,
+    24.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6-astra": [
+    23.0,
+    14.0,
+    63.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.1-sol": [
+    21.0,
+    15.0,
+    64.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.2-astra": [
+    23.0,
+    12.0,
+    65.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.2-sol": [
+    24.0,
+    13.0,
+    63.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.2-sol-high": [
+    21.0,
+    16.0,
+    63.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.2-sol-low": [
+    25.0,
+    32.0,
+    43.0
+  ],
+  "deepseek-v4.1-flash-1017:gpt-6.2-sol-medium": [
+    21.0,
+    18.0,
+    61.0
+  ],
+  "deepseek-v4.1-flash-1017:kimi-k3": [
+    37.0,
+    49.0,
+    14.0
+  ],
+  "deepseek-v4.1-flash-1017:kimi-k3.1-pro": [
+    25.0,
+    26.0,
+    49.0
+  ],
+  "deepseek-v4.1-flash-1017:minimax-m4": [
+    25.0,
+    34.0,
+    41.0
+  ],
+  "deepseek-v4.1-flash-1017:qwen3.7-max": [
+    49.0,
+    46.0,
+    5.0
+  ],
+  "deepseek-v4.1-flash-1017:qwen3.8-27b": [
+    27.0,
+    48.0,
+    25.0
+  ],
+  "deepseek-v4.1-flash-1017:qwen3.8-flash": [
+    28.0,
+    47.0,
+    25.0
+  ],
+  "deepseek-v4.1-flash-1017:qwen3.8-max-0902": [
+    23.0,
+    41.0,
+    36.0
+  ],
+  "deepseek-v4.1-flash-1017:qwen4-max": [
+    20.0,
+    46.0,
+    34.0
+  ],
+  "deepseek-v4.1-flash-1214:gemini-4-neon": [
+    27.0,
+    14.0,
+    59.0
+  ],
+  "deepseek-v4.1-flash-1214:glm-5.2": [
+    52.0,
+    41.0,
+    7.0
+  ],
+  "deepseek-v4.1-flash-1214:glm-5.3": [
+    35.0,
+    38.0,
+    27.0
+  ],
+  "deepseek-v4.1-flash-1214:glm-5.3-flash": [
+    40.0,
+    38.0,
+    22.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6-astra": [
+    25.0,
+    13.0,
+    62.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.1-sol": [
+    24.0,
+    12.0,
+    64.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.2-astra": [
+    24.0,
+    11.0,
+    65.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.2-sol": [
+    28.0,
+    11.0,
+    61.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.2-sol-high": [
+    27.0,
+    15.0,
+    58.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.2-sol-low": [
+    32.0,
+    30.0,
+    38.0
+  ],
+  "deepseek-v4.1-flash-1214:gpt-6.2-sol-medium": [
+    25.0,
+    15.0,
+    60.0
+  ],
+  "deepseek-v4.1-flash-1214:kimi-k3": [
+    48.0,
+    42.0,
+    10.0
+  ],
+  "deepseek-v4.1-flash-1214:kimi-k3.1-pro": [
+    29.0,
+    24.0,
+    47.0
+  ],
+  "deepseek-v4.1-flash-1214:minimax-m4": [
+    32.0,
+    31.0,
+    37.0
+  ],
+  "deepseek-v4.1-flash-1214:qwen3.7-max": [
+    57.0,
+    39.0,
+    4.0
+  ],
+  "deepseek-v4.1-flash-1214:qwen3.8-27b": [
+    45.0,
+    37.0,
+    18.0
+  ],
+  "deepseek-v4.1-flash-1214:qwen3.8-flash": [
+    36.0,
+    41.0,
+    23.0
+  ],
+  "deepseek-v4.1-flash-1214:qwen3.8-max-0902": [
+    35.0,
+    37.0,
+    28.0
+  ],
+  "deepseek-v4.1-flash-1214:qwen4-max": [
+    31.0,
+    37.0,
+    32.0
+  ],
+  "gemini-4-neon:glm-5.2": [
+    78.0,
+    15.0,
+    7.0
+  ],
+  "gemini-4-neon:glm-5.3": [
+    64.0,
+    16.0,
+    20.0
+  ],
+  "gemini-4-neon:glm-5.3-flash": [
+    68.0,
+    15.0,
+    17.0
+  ],
+  "gemini-4-neon:gpt-6-astra": [
+    47.0,
+    10.0,
+    43.0
+  ],
+  "gemini-4-neon:gpt-6.1-sol": [
+    50.0,
+    10.0,
+    40.0
+  ],
+  "gemini-4-neon:gpt-6.2-astra": [
+    47.0,
+    7.0,
+    46.0
+  ],
+  "gemini-4-neon:gpt-6.2-sol": [
+    47.0,
+    9.0,
+    44.0
+  ],
+  "gemini-4-neon:gpt-6.2-sol-high": [
+    56.0,
+    11.0,
+    33.0
+  ],
+  "gemini-4-neon:gpt-6.2-sol-low": [
+    62.0,
+    16.0,
+    22.0
+  ],
+  "gemini-4-neon:gpt-6.2-sol-medium": [
+    51.0,
+    10.0,
+    39.0
+  ],
+  "gemini-4-neon:kimi-k3": [
+    70.0,
+    15.0,
+    15.0
+  ],
+  "gemini-4-neon:kimi-k3.1-pro": [
+    61.0,
+    14.0,
+    25.0
+  ],
+  "gemini-4-neon:minimax-m4": [
+    60.0,
+    13.0,
+    27.0
+  ],
+  "gemini-4-neon:qwen3.7-max": [
+    83.0,
+    15.0,
+    2.0
+  ],
+  "gemini-4-neon:qwen3.8-27b": [
+    70.0,
+    15.0,
+    15.0
+  ],
+  "gemini-4-neon:qwen3.8-flash": [
+    69.0,
+    16.0,
+    15.0
+  ],
+  "gemini-4-neon:qwen3.8-max-0902": [
+    64.0,
+    16.0,
+    20.0
+  ],
+  "gemini-4-neon:qwen4-max": [
+    64.0,
+    14.0,
+    22.0
+  ],
+  "glm-5.2:glm-5.3": [
+    6.0,
+    48.0,
+    46.0
+  ],
+  "glm-5.2:glm-5.3-flash": [
+    9.0,
+    52.0,
+    39.0
+  ],
+  "glm-5.2:gpt-6-astra": [
+    7.0,
+    14.0,
+    79.0
+  ],
+  "glm-5.2:gpt-6.1-sol": [
+    8.0,
+    15.0,
+    77.0
+  ],
+  "glm-5.2:gpt-6.2-astra": [
+    7.0,
+    12.0,
+    81.0
+  ],
+  "glm-5.2:gpt-6.2-sol": [
+    6.0,
+    13.0,
+    81.0
+  ],
+  "glm-5.2:gpt-6.2-sol-high": [
+    7.0,
+    17.0,
+    76.0
+  ],
+  "glm-5.2:gpt-6.2-sol-low": [
+    8.0,
+    36.0,
+    56.0
+  ],
+  "glm-5.2:gpt-6.2-sol-medium": [
+    8.0,
+    18.0,
+    74.0
+  ],
+  "glm-5.2:kimi-k3": [
+    12.0,
+    58.0,
+    30.0
+  ],
+  "glm-5.2:kimi-k3.1-pro": [
+    6.0,
+    27.0,
+    67.0
+  ],
+  "glm-5.2:minimax-m4": [
+    9.0,
+    36.0,
+    55.0
+  ],
+  "glm-5.2:qwen3.7-max": [
+    28.0,
+    63.0,
+    9.0
+  ],
+  "glm-5.2:qwen3.8-27b": [
+    11.0,
+    52.0,
+    37.0
+  ],
+  "glm-5.2:qwen3.8-flash": [
+    10.0,
+    52.0,
+    38.0
+  ],
+  "glm-5.2:qwen3.8-max-0902": [
+    5.0,
+    44.0,
+    51.0
+  ],
+  "glm-5.2:qwen4-max": [
+    6.0,
+    43.0,
+    51.0
+  ],
+  "glm-5.3:glm-5.3-flash": [
+    29.0,
+    47.0,
+    24.0
+  ],
+  "glm-5.3:gpt-6-astra": [
+    20.0,
+    14.0,
+    66.0
+  ],
+  "glm-5.3:gpt-6.1-sol": [
+    20.0,
+    15.0,
+    65.0
+  ],
+  "glm-5.3:gpt-6.2-astra": [
+    21.0,
+    11.0,
+    68.0
+  ],
+  "glm-5.3:gpt-6.2-sol": [
+    22.0,
+    13.0,
+    65.0
+  ],
+  "glm-5.3:gpt-6.2-sol-high": [
+    22.0,
+    15.0,
+    63.0
+  ],
+  "glm-5.3:gpt-6.2-sol-low": [
+    29.0,
+    31.0,
+    40.0
+  ],
+  "glm-5.3:gpt-6.2-sol-medium": [
+    20.0,
+    17.0,
+    63.0
+  ],
+  "glm-5.3:kimi-k3": [
+    36.0,
+    47.0,
+    17.0
+  ],
+  "glm-5.3:kimi-k3.1-pro": [
+    21.0,
+    26.0,
+    53.0
+  ],
+  "glm-5.3:minimax-m4": [
+    25.0,
+    34.0,
+    41.0
+  ],
+  "glm-5.3:qwen3.7-max": [
+    51.0,
+    43.0,
+    6.0
+  ],
+  "glm-5.3:qwen3.8-27b": [
+    32.0,
+    47.0,
+    21.0
+  ],
+  "glm-5.3:qwen3.8-flash": [
+    30.0,
+    49.0,
+    21.0
+  ],
+  "glm-5.3:qwen3.8-max-0902": [
+    18.0,
+    45.0,
+    37.0
+  ],
+  "glm-5.3:qwen4-max": [
+    24.0,
+    39.0,
+    37.0
+  ],
+  "glm-5.3-flash:gpt-6-astra": [
+    20.0,
+    13.0,
+    67.0
+  ],
+  "glm-5.3-flash:gpt-6.1-sol": [
+    18.0,
+    15.0,
+    67.0
+  ],
+  "glm-5.3-flash:gpt-6.2-astra": [
+    17.0,
+    11.0,
+    72.0
+  ],
+  "glm-5.3-flash:gpt-6.2-sol": [
+    19.0,
+    13.0,
+    68.0
+  ],
+  "glm-5.3-flash:gpt-6.2-sol-high": [
+    24.0,
+    14.0,
+    62.0
+  ],
+  "glm-5.3-flash:gpt-6.2-sol-low": [
+    25.0,
+    32.0,
+    43.0
+  ],
+  "glm-5.3-flash:gpt-6.2-sol-medium": [
+    21.0,
+    19.0,
+    60.0
+  ],
+  "glm-5.3-flash:kimi-k3": [
+    32.0,
+    51.0,
+    17.0
+  ],
+  "glm-5.3-flash:kimi-k3.1-pro": [
+    21.0,
+    26.0,
+    53.0
+  ],
+  "glm-5.3-flash:minimax-m4": [
+    22.0,
+    34.0,
+    44.0
+  ],
+  "glm-5.3-flash:qwen3.7-max": [
+    46.0,
+    50.0,
+    4.0
+  ],
+  "glm-5.3-flash:qwen3.8-27b": [
+    29.0,
+    49.0,
+    22.0
+  ],
+  "glm-5.3-flash:qwen3.8-flash": [
+    26.0,
+    42.0,
+    32.0
+  ],
+  "glm-5.3-flash:qwen3.8-max-0902": [
+    22.0,
+    40.0,
+    38.0
+  ],
+  "glm-5.3-flash:qwen4-max": [
+    19.0,
+    42.0,
+    39.0
+  ],
+  "gpt-6-astra:gpt-6.1-sol": [
+    43.0,
+    13.0,
+    44.0
+  ],
+  "gpt-6-astra:gpt-6.2-astra": [
+    38.0,
+    12.0,
+    50.0
+  ],
+  "gpt-6-astra:gpt-6.2-sol": [
+    42.0,
+    12.0,
+    46.0
+  ],
+  "gpt-6-astra:gpt-6.2-sol-high": [
+    45.0,
+    14.0,
+    41.0
+  ],
+  "gpt-6-astra:gpt-6.2-sol-low": [
+    56.0,
+    14.0,
+    30.0
+  ],
+  "gpt-6-astra:gpt-6.2-sol-medium": [
+    46.0,
+    12.0,
+    42.0
+  ],
+  "gpt-6-astra:kimi-k3": [
+    69.0,
+    14.0,
+    17.0
+  ],
+  "gpt-6-astra:kimi-k3.1-pro": [
+    54.0,
+    11.0,
+    35.0
+  ],
+  "gpt-6-astra:minimax-m4": [
+    59.0,
+    14.0,
+    27.0
+  ],
+  "gpt-6-astra:qwen3.7-max": [
+    83.0,
+    15.0,
+    2.0
+  ],
+  "gpt-6-astra:qwen3.8-27b": [
+    72.0,
+    14.0,
+    14.0
+  ],
+  "gpt-6-astra:qwen3.8-flash": [
+    69.0,
+    14.0,
+    17.0
+  ],
+  "gpt-6-astra:qwen3.8-max-0902": [
+    65.0,
+    13.0,
+    22.0
+  ],
+  "gpt-6-astra:qwen4-max": [
+    63.0,
+    13.0,
+    24.0
+  ],
+  "gpt-6.1-sol:gpt-6.2-astra": [
+    40.0,
+    9.0,
+    51.0
+  ],
+  "gpt-6.1-sol:gpt-6.2-sol": [
+    39.0,
+    14.0,
+    47.0
+  ],
+  "gpt-6.1-sol:gpt-6.2-sol-high": [
+    47.0,
+    14.0,
+    39.0
+  ],
+  "gpt-6.1-sol:gpt-6.2-sol-low": [
+    63.0,
+    13.0,
+    24.0
+  ],
+  "gpt-6.1-sol:gpt-6.2-sol-medium": [
+    49.0,
+    13.0,
+    38.0
+  ],
+  "gpt-6.1-sol:kimi-k3": [
+    71.0,
+    14.0,
+    15.0
+  ],
+  "gpt-6.1-sol:kimi-k3.1-pro": [
+    50.0,
+    13.0,
+    37.0
+  ],
+  "gpt-6.1-sol:minimax-m4": [
+    61.0,
+    13.0,
+    26.0
+  ],
+  "gpt-6.1-sol:qwen3.7-max": [
+    83.0,
+    15.0,
+    2.0
+  ],
+  "gpt-6.1-sol:qwen3.8-27b": [
+    72.0,
+    15.0,
+    13.0
+  ],
+  "gpt-6.1-sol:qwen3.8-flash": [
+    65.0,
+    14.0,
+    21.0
+  ],
+  "gpt-6.1-sol:qwen3.8-max-0902": [
+    65.0,
+    14.0,
+    21.0
+  ],
+  "gpt-6.1-sol:qwen4-max": [
+    60.0,
+    13.0,
+    27.0
+  ],
+  "gpt-6.2-astra:gpt-6.2-sol": [
+    45.0,
+    9.0,
+    46.0
+  ],
+  "gpt-6.2-astra:gpt-6.2-sol-high": [
+    53.0,
+    10.0,
+    37.0
+  ],
+  "gpt-6.2-astra:gpt-6.2-sol-low": [
+    68.0,
+    11.0,
+    21.0
+  ],
+  "gpt-6.2-astra:gpt-6.2-sol-medium": [
+    58.0,
+    9.0,
+    33.0
+  ],
+  "gpt-6.2-astra:kimi-k3": [
+    71.0,
+    12.0,
+    17.0
+  ],
+  "gpt-6.2-astra:kimi-k3.1-pro": [
+    59.0,
+    9.0,
+    32.0
+  ],
+  "gpt-6.2-astra:minimax-m4": [
+    59.0,
+    12.0,
+    29.0
+  ],
+  "gpt-6.2-astra:qwen3.7-max": [
+    86.0,
+    12.0,
+    2.0
+  ],
+  "gpt-6.2-astra:qwen3.8-27b": [
+    75.0,
+    12.0,
+    13.0
+  ],
+  "gpt-6.2-astra:qwen3.8-flash": [
+    73.0,
+    11.0,
+    16.0
+  ],
+  "gpt-6.2-astra:qwen3.8-max-0902": [
+    63.0,
+    10.0,
+    27.0
+  ],
+  "gpt-6.2-astra:qwen4-max": [
+    66.0,
+    12.0,
+    22.0
+  ],
+  "gpt-6.2-sol:gpt-6.2-sol-high": [
+    52.0,
+    15.0,
+    33.0
+  ],
+  "gpt-6.2-sol:gpt-6.2-sol-low": [
+    61.0,
+    12.0,
+    27.0
+  ],
+  "gpt-6.2-sol:gpt-6.2-sol-medium": [
+    49.0,
+    12.0,
+    39.0
+  ],
+  "gpt-6.2-sol:kimi-k3": [
+    73.0,
+    11.0,
+    16.0
+  ],
+  "gpt-6.2-sol:kimi-k3.1-pro": [
+    54.0,
+    12.0,
+    34.0
+  ],
+  "gpt-6.2-sol:minimax-m4": [
+    54.0,
+    13.0,
+    33.0
+  ],
+  "gpt-6.2-sol:qwen3.7-max": [
+    84.0,
+    13.0,
+    3.0
+  ],
+  "gpt-6.2-sol:qwen3.8-27b": [
+    72.0,
+    13.0,
+    15.0
+  ],
+  "gpt-6.2-sol:qwen3.8-flash": [
+    69.0,
+    12.0,
+    19.0
+  ],
+  "gpt-6.2-sol:qwen3.8-max-0902": [
+    62.0,
+    12.0,
+    26.0
+  ],
+  "gpt-6.2-sol:qwen4-max": [
+    64.0,
+    12.0,
+    24.0
+  ],
+  "gpt-6.2-sol-high:gpt-6.2-sol-low": [
+    53.0,
+    16.0,
+    31.0
+  ],
+  "gpt-6.2-sol-high:gpt-6.2-sol-medium": [
+    42.0,
+    15.0,
+    43.0
+  ],
+  "gpt-6.2-sol-high:kimi-k3": [
+    67.0,
+    15.0,
+    18.0
+  ],
+  "gpt-6.2-sol-high:kimi-k3.1-pro": [
+    50.0,
+    12.0,
+    38.0
+  ],
+  "gpt-6.2-sol-high:minimax-m4": [
+    53.0,
+    16.0,
+    31.0
+  ],
+  "gpt-6.2-sol-high:qwen3.7-max": [
+    79.0,
+    17.0,
+    4.0
+  ],
+  "gpt-6.2-sol-high:qwen3.8-27b": [
+    68.0,
+    15.0,
+    17.0
+  ],
+  "gpt-6.2-sol-high:qwen3.8-flash": [
+    68.0,
+    15.0,
+    17.0
+  ],
+  "gpt-6.2-sol-high:qwen3.8-max-0902": [
+    60.0,
+    15.0,
+    25.0
+  ],
+  "gpt-6.2-sol-high:qwen4-max": [
+    57.0,
+    16.0,
+    27.0
+  ],
+  "gpt-6.2-sol-low:gpt-6.2-sol-medium": [
+    24.0,
+    18.0,
+    58.0
+  ],
+  "gpt-6.2-sol-low:kimi-k3": [
+    50.0,
+    33.0,
+    17.0
+  ],
+  "gpt-6.2-sol-low:kimi-k3.1-pro": [
+    32.0,
+    22.0,
+    46.0
+  ],
+  "gpt-6.2-sol-low:minimax-m4": [
+    34.0,
+    28.0,
+    38.0
+  ],
+  "gpt-6.2-sol-low:qwen3.7-max": [
+    63.0,
+    33.0,
+    4.0
+  ],
+  "gpt-6.2-sol-low:qwen3.8-27b": [
+    50.0,
+    29.0,
+    21.0
+  ],
+  "gpt-6.2-sol-low:qwen3.8-flash": [
+    44.0,
+    32.0,
+    24.0
+  ],
+  "gpt-6.2-sol-low:qwen3.8-max-0902": [
+    40.0,
+    29.0,
+    31.0
+  ],
+  "gpt-6.2-sol-low:qwen4-max": [
+    38.0,
+    27.0,
+    35.0
+  ],
+  "gpt-6.2-sol-medium:kimi-k3": [
+    67.0,
+    16.0,
+    17.0
+  ],
+  "gpt-6.2-sol-medium:kimi-k3.1-pro": [
+    51.0,
+    14.0,
+    35.0
+  ],
+  "gpt-6.2-sol-medium:minimax-m4": [
+    57.0,
+    16.0,
+    27.0
+  ],
+  "gpt-6.2-sol-medium:qwen3.7-max": [
+    78.0,
+    18.0,
+    4.0
+  ],
+  "gpt-6.2-sol-medium:qwen3.8-27b": [
+    67.0,
+    17.0,
+    16.0
+  ],
+  "gpt-6.2-sol-medium:qwen3.8-flash": [
+    64.0,
+    15.0,
+    21.0
+  ],
+  "gpt-6.2-sol-medium:qwen3.8-max-0902": [
+    62.0,
+    14.0,
+    24.0
+  ],
+  "gpt-6.2-sol-medium:qwen4-max": [
+    56.0,
+    16.0,
+    28.0
+  ],
+  "kimi-k3:kimi-k3.1-pro": [
+    15.0,
+    24.0,
+    61.0
+  ],
+  "kimi-k3:minimax-m4": [
+    19.0,
+    33.0,
+    48.0
+  ],
+  "kimi-k3:qwen3.7-max": [
+    40.0,
+    54.0,
+    6.0
+  ],
+  "kimi-k3:qwen3.8-27b": [
+    21.0,
+    47.0,
+    32.0
+  ],
+  "kimi-k3:qwen3.8-flash": [
+    17.0,
+    48.0,
+    35.0
+  ],
+  "kimi-k3:qwen3.8-max-0902": [
+    17.0,
+    42.0,
+    41.0
+  ],
+  "kimi-k3:qwen4-max": [
+    12.0,
+    43.0,
+    45.0
+  ],
+  "kimi-k3.1-pro:minimax-m4": [
+    40.0,
+    21.0,
+    39.0
+  ],
+  "kimi-k3.1-pro:qwen3.7-max": [
+    69.0,
+    26.0,
+    5.0
+  ],
+  "kimi-k3.1-pro:qwen3.8-27b": [
+    59.0,
+    24.0,
+    17.0
+  ],
+  "kimi-k3.1-pro:qwen3.8-flash": [
+    54.0,
+    27.0,
+    19.0
+  ],
+  "kimi-k3.1-pro:qwen3.8-max-0902": [
+    49.0,
+    24.0,
+    27.0
+  ],
+  "kimi-k3.1-pro:qwen4-max": [
+    43.0,
+    24.0,
+    33.0
+  ],
+  "minimax-m4:qwen3.7-max": [
+    61.0,
+    34.0,
+    5.0
+  ],
+  "minimax-m4:qwen3.8-27b": [
+    48.0,
+    34.0,
+    18.0
+  ],
+  "minimax-m4:qwen3.8-flash": [
+    43.0,
+    32.0,
+    25.0
+  ],
+  "minimax-m4:qwen3.8-max-0902": [
+    38.0,
+    31.0,
+    31.0
+  ],
+  "minimax-m4:qwen4-max": [
+    39.0,
+    34.0,
+    27.0
+  ],
+  "qwen3.7-max:qwen3.8-27b": [
+    8.0,
+    48.0,
+    44.0
+  ],
+  "qwen3.7-max:qwen3.8-flash": [
+    6.0,
+    47.0,
+    47.0
+  ],
+  "qwen3.7-max:qwen3.8-max-0902": [
+    4.0,
+    40.0,
+    56.0
+  ],
+  "qwen3.7-max:qwen4-max": [
+    7.0,
+    38.0,
+    55.0
+  ],
+  "qwen3.8-27b:qwen3.8-flash": [
+    25.0,
+    43.0,
+    32.0
+  ],
+  "qwen3.8-27b:qwen3.8-max-0902": [
+    18.0,
+    42.0,
+    40.0
+  ],
+  "qwen3.8-27b:qwen4-max": [
+    18.0,
+    41.0,
+    41.0
+  ],
+  "qwen3.8-flash:qwen3.8-max-0902": [
+    23.0,
+    43.0,
+    34.0
+  ],
+  "qwen3.8-flash:qwen4-max": [
+    23.0,
+    39.0,
+    38.0
+  ],
+  "qwen3.8-max-0902:qwen4-max": [
+    24.0,
+    36.0,
+    40.0
+  ]
+}

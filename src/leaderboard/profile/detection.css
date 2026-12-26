@@ -1,0 +1,93 @@
+.detection .profile-heading {
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.detection .profile-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+.detection select {
+  background: white;
+  border: 1px solid #dcdfea;
+  border-radius: 8px;
+  color: #41465d;
+  font: inherit;
+  font-size: 12px;
+  padding: 6px 8px;
+}
+.defect-flow {
+  display: grid;
+  grid-template-rows: 100%;
+  grid-template-columns: 86px 1fr 1fr 132px;
+  align-items: center;
+  height: 234px;
+  margin-top: 18px;
+  font-size: 12px;
+  color: #555b72;
+}
+.defect-flow b {
+  font-weight: 600;
+  display: block;
+  color: #242744;
+  margin-top: 3px;
+}
+.flow-graph,
+.flow-outcomes {
+  height: 100%;
+  position: relative;
+}
+.flow-graph svg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  overflow: visible;
+}
+.flow-graph i {
+  position: absolute;
+  width: 7px;
+  left: 0;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  z-index: 1;
+  pointer-events: none;
+}
+.flow-graph i.end {
+  left: 100%;
+}
+.flow-outcomes > div,
+.covered-label {
+  position: absolute;
+  transform: translateY(-50%);
+  left: 14px;
+}
+.covered-label {
+  left: 100%;
+  transform: translate(-50%, -50%);
+  padding: 4px 7px;
+  text-align: center;
+  background: #fffefef2;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  z-index: 2;
+}
+.detection .profile-heading h2 {
+  width: auto;
+}
+@media (max-width: 560px) {
+  .defect-flow {
+    grid-template-columns: 52px 1fr 1fr 92px;
+    font-size: 11px;
+  }
+  .flow-graph i {
+    width: 5px;
+  }
+  .flow-outcomes > div {
+    left: 8px;
+  }
+  .covered-label {
+    padding: 3px;
+  }
+}

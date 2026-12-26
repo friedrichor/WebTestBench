@@ -1,0 +1,206 @@
+.chart {
+  --axis-space: 72px;
+  --preferred: rgb(144 238 144 / 25%);
+  padding: 24px 28px 18px;
+  margin-top: 16px;
+}
+.chart .toolbar {
+  margin-bottom: 28px;
+}
+.toggle {
+  display: flex;
+  background: #f1f2f7;
+  padding: 3px;
+  border-radius: 9px;
+}
+.toggle button {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 550;
+  color: #636981;
+  border-radius: 6px;
+}
+.toggle [aria-pressed='true'] {
+  color: var(--violet);
+  background: white;
+  box-shadow: 0 1px 4px #1721401f;
+}
+.legend,
+.axis,
+.plot {
+  font-size: 13px;
+  color: #61697d;
+}
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+.legend span:first-child::before {
+  content: '';
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  margin-right: 7px;
+  background: var(--preferred);
+  border: 1px solid #adf0ad;
+  border-radius: 2px;
+}
+.legend span + span::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  border-top: 2px dashed #7456eb;
+  margin: 0 7px 3px;
+}
+.plot-scroll {
+  overflow-x: auto;
+  padding-bottom: 38px;
+}
+.plot {
+  position: relative;
+  margin: 26px 20px 0 var(--axis-space);
+  height: clamp(360px, 38vw, max(420px, 28vw));
+  border: solid #dce0eb;
+  border-width: 0 0 1px 1px;
+}
+.plot p {
+  padding: 80px 10px;
+  text-align: center;
+}
+.horizontal,
+.vertical {
+  position: absolute;
+  border: 0 dashed #e2e5ef;
+  pointer-events: none;
+}
+.horizontal {
+  width: 100%;
+  border-top-width: 1px;
+}
+.vertical {
+  height: 100%;
+  border-left-width: 1px;
+}
+.horizontal span,
+.vertical span {
+  position: absolute;
+}
+.horizontal span {
+  right: calc(100% + 10px);
+  transform: translateY(-50%);
+}
+.vertical span {
+  top: calc(100% + 10px);
+  display: flex;
+  justify-content: center;
+  width: 0;
+}
+.plot svg {
+  position: absolute;
+}
+.point {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  background: white;
+  border: 1.6px solid var(--point-color);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 5px #17214014;
+}
+.point img {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+}
+.point.lower-effort {
+  border-color: #b1b5bd;
+}
+.point.lower-effort img {
+  filter: grayscale(1);
+  opacity: 0.48;
+}
+.point.focus {
+  z-index: 2;
+  box-shadow: 0 0 0 5px #876aff35;
+}
+.tag {
+  position: absolute;
+  text-align: center;
+  white-space: pre;
+  font: 550 12px/18px system-ui;
+  color: #343751;
+  text-shadow:
+    0 0 3px white,
+    0 0 4px white;
+}
+.tag.focus {
+  color: var(--violet);
+}
+.tooltip {
+  position: absolute;
+  z-index: 3;
+  background: #17182e;
+  color: white;
+  border-radius: 9px;
+  padding: 10px 13px;
+  line-height: 1.75;
+  pointer-events: none;
+  width: 200px;
+}
+.axis {
+  text-align: center;
+  margin: 6px 0 4px;
+  font-size: 15px;
+  font-weight: 550;
+  color: #40465b;
+}
+.y-axis {
+  position: absolute;
+  margin: 0;
+  top: 50%;
+  left: calc(-1 * var(--axis-space));
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  .plot {
+    min-height: 420px;
+  }
+}
+@media (max-width: 880px) {
+  .chart {
+    padding-inline: 16px;
+  }
+  .plot {
+    --axis-space: 54px;
+    min-height: 480px;
+  }
+}
+@media (max-width: 700px) {
+  .axis,
+  .legend {
+    font-size: 13px;
+  }
+  .chart {
+    padding: 16px;
+  }
+  .plot {
+    font-size: 12px;
+  }
+  .toggle button {
+    padding-inline: 9px;
+  }
+}
+.quadrants {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--preferred), var(--preferred)) top left / 50% 50% no-repeat,
+    linear-gradient(rgb(235 235 235 / 25%), rgb(235 235 235 / 25%)) bottom right / 50% 50% no-repeat;
+}

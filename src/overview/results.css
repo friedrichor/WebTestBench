@@ -1,0 +1,42 @@
+.research {
+  width: min(90%, 1190px);
+  margin: auto;
+  padding: 72px 0;
+  text-align: center;
+}
+.research > h2 {
+  margin: 0 0 30px;
+}
+.explore-board,
+.bar-label:hover {
+  color: var(--violet);
+}
+#results .panel {
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+#results .overview h3 {
+  margin: 0;
+  font:
+    400 17px 'Times New Roman',
+    serif;
+  letter-spacing: -0.025em;
+}
+#results .chart h2 {
+  margin: 0;
+  font: 400 clamp(20px, 3vw, 24px) 'Times New Roman', serif;
+  letter-spacing: -0.025em;
+}
+#results .tag:hover {
+  color: var(--violet);
+}
+.explore-board {
+  display: inline-block;
+  font-weight: 600;
+  margin-top: 28px;
+}
+@media (max-width: 760px) {
+  .research {
+    padding: 48px 0;
+  }
+}

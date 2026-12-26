@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Theater tickets",
+    "domain": "Commerce",
+    "request": "I want a theater ticketing website where visitors can browse plays and performance times, select seats through an interactive seat map (which shows available and sold seats), and add multiple tickets to the shopping cart. During checkout, users need to fill in their personal information. After the purchase is completed, users can view their order history and apply for refunds for eligible orders.",
+    "slug": "theater-tickets",
+    "defects": [
+      {
+        "expected": "The seating chart must be updated in real time when users select or deselect seats.",
+        "observed": "You can rebook your reserved seats by returning to the main page."
+      },
+      {
+        "expected": "Users can apply for refunds for eligible orders from their order history.",
+        "observed": "The system was unable to determine the current date, resulting in the inability to issue a refund after the order was completed."
+      },
+      {
+        "expected": "Personal information must be filled in correctly in order to be submitted.",
+        "observed": "You can submit a phone number containing incorrect numbers or letters, and you can also submit the due date as long as there is any information provided."
+      }
+    ]
+  },
+  {
+    "name": "Office bookings",
+    "domain": "Commerce",
+    "request": "I want a webpage where employees can reserve office resources like meeting rooms, projectors, and shared workstations. They should be able to pick a resource from a list, choose a date and time, provide a short purpose or title, and submit a reservation. They should also be able to see a simple list of their upcoming reservations and cancel them if needed.",
+    "slug": "office-bookings",
+    "defects": [
+      {
+        "expected": "The same resource can only be booked by one employee at a time, and cannot be booked repeatedly.",
+        "observed": "The same resource can be booked repeatedly within the same time period."
+      },
+      {
+        "expected": "The webpage can automatically check whether the selected resource is already occupied within the target time period. If there is a conflict, it will prompt that the reservation is not possible.",
+        "observed": "The system cannot automatically check whether resources are occupied."
+      },
+      {
+        "expected": "Users cannot select past dates and times when making a reservation.",
+        "observed": "You can choose the time that has already passed in the day."
+      },
+      {
+        "expected": "Users cannot cancel past dates and times when canceling a reservation.",
+        "observed": "You can cancel the time that has already passed for the day."
+      },
+      {
+        "expected": "Provide a confirmation message or visual feedback when the user cancels their appointment.",
+        "observed": "If there is no visual feedback, you can cancel directly."
+      },
+      {
+        "expected": "The webpage visually distinguishes between selected and unselected office resource time slots.",
+        "observed": "There was no distinction between selected and unselected time periods."
+      }
+    ]
+  },
+  {
+    "name": "Annual impact report",
+    "domain": "Presentation",
+    "request": "I want a webpage for a non-profit organization to showcase its Annual Impact Report. The report should be divided into multiple chapters, which visitors can navigate through by scrolling or clicking. Each chapter will include basic data visualizations that illustrate the organization’s impact. Visitors should be able to read all chapters to learn about the non-profit’s achievements over the year.The webpage should support exporting chapter data and saving chapters locally as favorites. Favorite status will only be stored in the local cache and will not be synced with the cloud. Additionally, chart interactions must be performed only after activating the corresponding chapter; any reverse operations will trigger data loading errors.",
+    "slug": "annual-impact-report",
+    "defects": [
+      {
+        "expected": "Each chapter must correctly display its relevant data visualization content and must not be confused with the content of other chapters.",
+        "observed": "The loaded visualization chart shows a loading error."
+      },
+      {
+        "expected": "Data visualizations must be rendered and displayed when they are visible to visitors in the relevant sections.",
+        "observed": "When you swipe to the corresponding chapter, you need to click the button to load the chart."
+      },
+      {
+        "expected": "You can click on the corresponding chapter to view detailed information.",
+        "observed": "Clicking does not redirect to view detailed information."
+      },
+      {
+        "expected": "Users can view all the chapters they have saved on a separate page.",
+        "observed": "This page was not viewed/favorited."
+      }
+    ]
+  },
+  {
+    "name": "Course roadmap",
+    "domain": "Presentation",
+    "request": "I want a web page that displays a course outline organized into multiple stages, where each stage contains several topics with learning objectives. Visitors can view different learning pathways (such as Beginner, Intermediate, Advanced), and when they select a pathway, the relevant sections are highlighted or emphasized to show which parts of the course apply to that pathway. Each section should display its stage number, topic name, objectives, and estimated duration.The highlight styles for different pathways do not interfere with each other, and the highlight records of the previous pathway are retained when switching pathways. Additionally, clicking on a topic name expands the supplementary learning resources for that topic, and the expanded state is synchronously linked with pathway switches.",
+    "slug": "course-roadmap",
+    "defects": [
+      {
+        "expected": "Users can choose a learning path (beginner, intermediate, advanced) from the available options.",
+        "observed": "The page does not respond after selection."
+      },
+      {
+        "expected": "Users can create custom paths",
+        "observed": "Users cannot create custom paths."
+      },
+      {
+        "expected": "Users can modify custom paths (e.g., target order, path name, etc.).",
+        "observed": "The path name cannot be modified, and the order of the targets cannot be manually adjusted by dragging and dropping."
+      },
+      {
+        "expected": "When selecting a path, the previous path will be highlighted.",
+        "observed": "When switching, the highlighted content of the course was not retained."
+      }
+    ]
+  },
+  {
+    "name": "Job board",
+    "domain": "Search",
+    "request": "I want a job board webpage where employers can create and manage job listings by entering details like title, description, location, salary range, and required skills. Job seekers should be able to browse all available listings, filter them by industry, location, and employment type, and search by keywords. Each job listing page should display full details and allow job seekers to submit a simple application form with their contact information and a short message. There should also be a basic dashboard for employers to view their posted jobs and see a list of submitted applications for each listing.",
+    "slug": "job-board",
+    "defects": [
+      {
+        "expected": "Job seekers are not allowed to submit multiple applications for the same position using the same contact information.",
+        "observed": "Job seekers can use the same contact information to submit multiple applications for the same position."
+      },
+      {
+        "expected": "Job seekers must not submit job applications with missing or incorrect personal information.",
+        "observed": "You can still submit even if the email format is incorrect."
+      },
+      {
+        "expected": "Job seekers cannot post job openings.",
+        "observed": "Even after switching to a job seeker profile, the \"Post Job\" button, which shouldn't be there, still appears in the upper right corner."
+      }
+    ]
+  },
+  {
+    "name": "Error lookup",
+    "domain": "Search",
+    "request": "I want a webpage where users can paste an error message into a text box and search a database of known error patterns. The system should display a list of matching errors, showing the error name and a brief description. Users can click on any result to see a detail page that explains common root causes and includes a few self-check steps to help diagnose the problem.\nAdd a fuzzy search function, which can match relevant errors with incomplete text or core keywords, and score the usefulness of search results.",
+    "slug": "error-lookup",
+    "defects": [
+      {
+        "expected": "Next to each search result is a \"Was it helpful?\" rating button.",
+        "observed": "No corresponding tag exists"
+      },
+      {
+        "expected": "Is there a clear empty status message when there are no matching results?",
+        "observed": "There is no rating function."
+      },
+      {
+        "expected": "The matching degree is consistent with the actual number of matches.",
+        "observed": "Inconsistent"
+      }
+    ]
+  },
+  {
+    "name": "Recipe sharing",
+    "domain": "User-Generated Content",
+    "request": "I want a recipe sharing website where users can create and publish recipes with multiple steps. Each recipe should have a title, description, and a list of ingredients. Users can add steps one by one to describe the cooking process. Other users can browse all published recipes, view the full details of any recipe including all its steps, and leave comments on recipes they've tried. The site should have a simple way to see all recipes and click into any one to read it fully. Added a five-star rating feature for recipes.",
+    "slug": "recipe-sharing",
+    "defects": [
+      {
+        "expected": "Recipes must be created using the correct time format; otherwise, they cannot be created.",
+        "observed": "The estimated time is still possible even with random characters."
+      },
+      {
+        "expected": "The rating record for a recipe will be saved after a user rates it.",
+        "observed": "It can only update the overall score for the recipe, but it cannot see the user's rating history."
+      },
+      {
+        "expected": "The URL for creating the recipe must be entered in the correct format; otherwise, it cannot be created.",
+        "observed": "You can enter any characters."
+      },
+      {
+        "expected": "Users cannot rate the recipes they post.",
+        "observed": "You can rate your own recipes."
+      }
+    ]
+  },
+  {
+    "name": "Flashcard library",
+    "domain": "User-Generated Content",
+    "request": "I want a flashcard learning website where I can create study cards with a question, answer, tags, and difficulty level, organized into card sets. During review sessions, I can mark each card as \"I know,\" \"I don't know,\" or \"Uncertain,\" and the system tracks my overall progress and suggests which cards to review next. I can publish my card sets for others to browse, save, and use. Other users can also rate the quality of my published card sets by evaluating clarity, accuracy, and whether the difficulty level matches the content.",
+    "slug": "flashcard-library",
+    "defects": [
+      {
+        "expected": "You cannot publish an empty card set (it must contain at least one flash card).",
+        "observed": "You can publish empty card sets."
+      },
+      {
+        "expected": "Users can save card sets posted by other users to their own collections.",
+        "observed": "There is no place to view favorites."
+      },
+      {
+        "expected": "The system suggests which cards to view next based on the user's previous behavior (prioritizing cards marked \"I don't know\" and \"unsure\").",
+        "observed": "This feature has not been implemented."
+      }
+    ]
+  },
+  {
+    "name": "Cash flow dashboard",
+    "domain": "Data Management",
+    "request": "I want a cash flow management dashboard for a small business where I can record recurring and one-off income and expenses, assign them to categories, projects, and payment methods, and mark whether they are paid, pending, or expected. The dashboard should let me filter and sort transactions, see historical cash flow charts, and view simple forecasts of future cash balances based on upcoming expected payments and recurring items. I also want to create custom views for specific business areas (like marketing, operations, or a particular client) so I can quickly switch between them and see tailored summaries.",
+    "slug": "cash-flow-dashboard",
+    "defects": [
+      {
+        "expected": "When validating transaction data, the system can prevent obviously invalid inputs (such as \"paid\" records for future dates, negative income amounts, etc.) and provide clear prompts.",
+        "observed": "Unable to prevent \"paid\" records from appearing on future dates"
+      },
+      {
+        "expected": "Users can use filtering and sorting features (such as by category, time, status, and amount) to flexibly view transaction records.",
+        "observed": "There is no button to filter transactions by payment method."
+      },
+      {
+        "expected": "When creating a custom view, the same name cannot appear twice.",
+        "observed": "The same name can appear."
+      },
+      {
+        "expected": "When creating a custom view, users cannot create a view if the view name, associated business domain, or filter criteria (fixed category/project/customer) are empty.",
+        "observed": "You can directly generate a custom view after entering the name."
+      },
+      {
+        "expected": "Transactions that have already been paid cannot be deleted; only non-core information such as notes can be modified. Modifications to the cycle or amount of frequent transactions require re-triggering the prediction calculation.",
+        "observed": "Transactions in all states can be deleted."
+      },
+      {
+        "expected": "Users can delete transaction information, and a confirmation pop-up will appear.",
+        "observed": "No confirmation deletion button popped up"
+      }
+    ]
+  },
+  {
+    "name": "Gallery CRM",
+    "domain": "Data Management",
+    "request": "I want a CRM admin page designed for niche businesses where staff can manage detailed customer records, track ongoing business-specific workflows, and review performance summaries. For example, a gallery should follow collectors’ interests, exhibition invitations, and artwork purchases. Staff should be able to create and update customers, attach related items like artworks, apply custom statuses that reflect each workflow, filter and segment customers based on behavior or attributes, and view configurable summary reports that show engagement and revenue patterns for their particular niche.",
+    "slug": "gallery-crm",
+    "defects": [
+      {
+        "expected": "The system supports creating and configuring custom states (such as \"Invited\", \"Attended\", \"Purchased\", \"Following Up\") for business processes (such as exhibition invitations and purchasing processes).",
+        "observed": "Unable to configure custom status"
+      },
+      {
+        "expected": "Employees can create and update detailed customer records, which include fields such as collectors' contact information, interests, and historical interactions.",
+        "observed": "Basic information can only be created and edited; interests and preferences cannot be edited."
+      },
+      {
+        "expected": "Employees can apply and update these custom states in customer records to accurately reflect the stage of business each customer is in.",
+        "observed": "After changing the status and returning to the original interface, the status cannot be updated; the user remains in the state before the change."
+      },
+      {
+        "expected": "Employees can filter customers based on their behavior (such as recent interaction time, number of exhibition visits), attributes (such as interest categories, collection level), or custom tags.",
+        "observed": "The function of filtering customers is not available; customers can only be filtered by identity."
+      },
+      {
+        "expected": "The system can generate configurable summary reports, allowing employees to select specific market segments, timeframes, and key metrics (such as customer engagement and revenue contribution).",
+        "observed": "Unable to select a specific time"
+      },
+      {
+        "expected": "The system provides multiple views of the customer list (such as tables and dashboards) and allows employees to sort by different columns (such as the last interaction date).",
+        "observed": "Unable to customize sorting"
+      },
+      {
+        "expected": "Employees can export customer lists or report results to a standard format (such as CSV), ensuring the exported file is complete and correctly formatted.",
+        "observed": "No results report export function"
+      },
+      {
+        "expected": "The system can effectively handle concurrent operations, preventing data overwriting or loss when multiple employees edit the same customer record at the same time.",
+        "observed": "Unable to operate on two devices simultaneously, unable to verify whether it can be processed."
+      },
+      {
+        "expected": "When an employee deletes a customer interaction record (such as an incorrectly entered invitation record), the system will require secondary confirmation to prevent accidental operations.",
+        "observed": "No secondary confirmation function"
+      },
+      {
+        "expected": "The system can automatically mark or update customer status based on preset rules (such as customers not interacting for more than a year) and prompt employees to follow up.",
+        "observed": "No automatic preset/marking function"
+      }
+    ]
+  },
+  {
+    "name": "Wedding planner",
+    "domain": "Workflow",
+    "request": "I want a wedding planning website where couples can create and update a simple planning dashboard with key details like wedding date, budget, and guest count. They should be able to browse, filter, and search venue and vendor listings by categories such as location type, price range, and service type, and mark favorites for later. The site should also offer a collection of planning tips and checklists that users can view, save to their dashboard, and mark as completed.",
+    "slug": "wedding-planner",
+    "defects": [
+      {
+        "expected": "The wedding date cannot be an invalid date in the past.",
+        "observed": "The validation function requiring the wedding date to be a valid future date (not a past date) cannot be implemented."
+      },
+      {
+        "expected": "The webpage allows users to filter venues/suppliers by location type, price range, and service type.",
+        "observed": "When browsing the venue list, none of the venue listings displayed specific wedding venue information (name, location, price, type)."
+      },
+      {
+        "expected": "Provides a keyword search function for venues/suppliers.",
+        "observed": "When browsing the supplier list, the price range field from the relevant wedding supplier information is not displayed in any of the supplier lists."
+      },
+      {
+        "expected": "The wedding budget cannot be plural.",
+        "observed": "Unable to meet the constraint that the budget must be a positive value in the creation of the planning dashboard."
+      },
+      {
+        "expected": "The number of guests cannot be negative.",
+        "observed": "The restriction that the number of guests must be a non-negative integer in the creation of the plan dashboard has not been implemented."
+      },
+      {
+        "expected": "When a user clicks the \"View Details\" button, they are smoothly redirected to the details page.",
+        "observed": "Clicking the button does not redirect."
+      },
+      {
+        "expected": "The venue/supplier information includes key details (location, price, services offered).",
+        "observed": "The specific price cannot be displayed correctly."
+      }
+    ]
+  },
+  {
+    "name": "Project board",
+    "domain": "Workflow",
+    "request": "I want a project management page where my team can organize multiple projects, each with its own kanban board for tasks. We should be able to create tasks with due dates, priorities, and assignees, drag them between columns, and quickly filter or search tasks by status, assignee, or keyword. Team members should be able to mark progress on tasks and see a concise summary of the project’s overall status. There should be a real-time chat panel attached to each project for ongoing discussion.",
+    "slug": "project-board",
+    "defects": [
+      {
+        "expected": "To create a task, you must enter the due date, priority, and person in charge.",
+        "observed": "You can submit a task even if you don't select a deadline when creating it."
+      },
+      {
+        "expected": "The deadline for the task must be a valid future date or current date.",
+        "observed": "Unable to meet the rule that \"the deadline must be a valid future date or current date\" when creating a task."
+      },
+      {
+        "expected": "When performing filtering or search operations, the task list displayed by the system must strictly match the selected conditions, and there must be no missed or false reports.",
+        "observed": "Unable to locate the search item correctly"
+      },
+      {
+        "expected": "The chat panel should provide an immediate visual alert (such as a red dot indicating no messages or scrolling to the bottom) when new messages arrive.",
+        "observed": "Unable to verify"
+      },
+      {
+        "expected": "The project summary area should include key metrics such as \"total number of tasks\", \"percentage of tasks completed\", and \"number of overdue tasks\".",
+        "observed": "No overdue tasks"
+      }
+    ]
+  },
+  {
+    "name": "Virtual laboratory",
+    "domain": "Tool",
+    "request": "I want a website that implements a pure front-end interactive laboratory simulation platform. Users can place different experimental equipment on the page, configure experimental parameters, and observe the results in real-time through animations or charts. Each experimental component can be dragged, rotated, and scaled, and the components have dynamic dependencies: a change in one component immediately affects the behavior of other components and the overall experiment results. Users can run multiple experiment instances simultaneously, and when switching parameter combinations, the page must dynamically update all related animations and data in the front-end, while keeping each instance's state independent but comparable. The simulation requires complex physical or logical calculations to be executed in real-time on the front-end, with smooth interactive responses, and allows users to save and restore experiment scene states.\nThe platform is divided into sections: Experiment Editor, Multi-Instance Comparison and Historical Scenarios. Local states are retained when switching between sections, and modifications made in the editor will trigger automatic synchronous updates on the comparison page. The editor supports drag-and-drop, rotation and zooming; the comparison page allows independent running/pausing of multiple instances—all operational states are preserved after any action.",
+    "slug": "virtual-laboratory",
+    "defects": [
+      {
+        "expected": "When a user changes the state of one of the experimental components, the results of other linked components will also change accordingly.",
+        "observed": "Other linkage components remain unchanged."
+      },
+      {
+        "expected": "Users can drag, rotate, and scale each experimental component.",
+        "observed": "Unable to rotate and scale"
+      },
+      {
+        "expected": "When the experiment is started/paused on the editing page, the corresponding data on the comparison page must also be started/paused synchronously.",
+        "observed": "Synchronization fails; comparison pages can only be started/paused manually."
+      },
+      {
+        "expected": "When users add experimental components, the components appear in a prominent and easily accessible location.",
+        "observed": "When adding components, they always appear at the very bottom of the page, making them inconvenient to access."
+      }
+    ]
+  },
+  {
+    "name": "Decision matrix",
+    "domain": "Tool",
+    "request": "I want a webpage where I can create a decision topic, define comparison criteria, assign a weight to each criterion, and then add multiple options to compare on a single page. For each option, I should be able to enter scores per criterion, see a weighted score automatically calculated, and view a simple ranking of options to help me choose. I should be able to rename, reorder, and remove options and criteria as I refine the decision.",
+    "slug": "decision-matrix",
+    "defects": [
+      {
+        "expected": "The comparison criteria and options ensure their uniqueness and prevent repetition.",
+        "observed": "Labels and options are not unique and can be repeated."
+      },
+      {
+        "expected": "Users can view the option names in the counterweight section.",
+        "observed": "The option name and displayed content are not visible in the counterweight section."
+      },
+      {
+        "expected": "Users can rename, reorder, and delete standards.",
+        "observed": "Unable to rename the standard"
+      },
+      {
+        "expected": "The sum of all standard weights is constrained to 100%; warnings will be issued if the sum exceeds or falls below 100%.",
+        "observed": "No prompts on the page"
+      },
+      {
+        "expected": "When the total weights are not 100, there will be a different visual feedback compared to when the total weights are 100.",
+        "observed": "No visual feedback"
+      }
+    ]
+  }
+]

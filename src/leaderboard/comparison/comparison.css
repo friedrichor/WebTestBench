@@ -1,0 +1,344 @@
+.compare-page .profile-title {
+  justify-content: space-between;
+}
+.compare-page .profile-heading > span,
+.compare-page small,
+.duel-labels {
+  color: var(--muted);
+  font-size: 12px;
+}
+.compare-page .profile-heading {
+  margin-bottom: 16px;
+  gap: 8px;
+}
+.compare-page {
+  container-type: inline-size;
+}
+.compare-picks {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.compare-pick {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  background: white;
+  position: relative;
+}
+.compare-pick .profile-picker {
+  flex: 1;
+  min-width: 0;
+  position: static;
+}
+.compare-pick .picker-trigger {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 0;
+  box-shadow: none;
+  padding: 14px 28px 14px 14px;
+  font: 600 14px/1.4 var(--profile-sans);
+  background-color: transparent;
+}
+.compare-pick .picker-trigger img {
+  width: 24px;
+}
+.compare-pick .picker-trigger small {
+  font-weight: 500;
+}
+.compare-pick .picker-trigger small:last-child {
+  display: block;
+  margin-top: 3px;
+}
+.compare-pick > button {
+  padding: 0 10px 0 0;
+  font-size: 20px;
+  color: var(--muted);
+}
+.compare-pick > button:hover {
+  color: var(--violet);
+}
+.compare-pick .options {
+  left: -4px;
+  right: auto;
+  width: min(374px, calc(100vw - 40px));
+}
+.compare-pick:nth-child(n + 3) .options,
+.compare-pick:last-child .options {
+  left: auto;
+  right: 0;
+}
+.duel-labels {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  text-align: center;
+}
+.duel-labels div:first-child {
+  text-align: left;
+}
+.duel-labels div:last-child {
+  text-align: right;
+}
+.duel-labels strong {
+  display: block;
+  color: #191c32;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.duel-labels div:nth-child(2) strong {
+  color: var(--muted);
+  font-weight: 500;
+}
+.duel-track,
+.tool-compare > div {
+  display: flex;
+  border-radius: 6px;
+  height: 15px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+.compare-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.compare-scroll table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  table-layout: fixed;
+}
+.compare-scroll th,
+.compare-scroll td {
+  padding: 11px 12px;
+  text-align: left;
+  border-bottom: 1px solid #edeef4;
+  font-weight: 500;
+}
+.compare-scroll th:first-child {
+  position: sticky;
+  left: 0;
+  width: 174px;
+  background: white;
+  padding-left: 0;
+}
+.compare-scroll thead th {
+  font-weight: 600;
+}
+.compare-scroll thead th:first-child {
+  color: var(--muted);
+}
+.compare-scroll tbody tr:last-child > * {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.compare-scroll th i,
+.radar-detail > i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  margin-right: 7px;
+}
+.compare-value {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.compare-value .best {
+  font-weight: 700;
+}
+.compare-value span {
+  text-align: right;
+  width: 58px;
+  font-size: 14px;
+}
+.compare-value div {
+  background: #e9ebf2;
+  flex: 1;
+}
+.compare-value div,
+.compare-value i {
+  display: block;
+  height: 8px;
+  border-radius: 3px;
+}
+.compare-value small {
+  min-width: 50px;
+  text-align: right;
+}
+.radar-layout {
+  display: grid;
+  grid-template-columns: minmax(310px, 40%) 1fr;
+  align-items: center;
+  gap: 5%;
+}
+.radar-layout svg {
+  width: 100%;
+  max-width: 430px;
+  justify-self: center;
+  fill: #555a70;
+  font-size: 13px;
+}
+.radar-detail {
+  padding: 14px 0;
+  font-weight: 600;
+}
+.radar-detail + .radar-detail {
+  border-top: 1px solid var(--line);
+}
+.radar-detail > div {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 10px;
+  font-weight: 500;
+  font-size: 12px;
+  color: var(--muted);
+}
+.radar-detail b {
+  display: block;
+  color: #171931;
+  font-size: 16px;
+}
+.tool-compare {
+  display: grid;
+  grid-template-columns: 174px 1fr 65px;
+  align-items: center;
+  margin: 14px 0;
+  gap: 12px;
+}
+.tool-compare > div {
+  margin: 0;
+  height: 20px;
+}
+.tool-compare strong {
+  text-align: right;
+  font-weight: 600;
+}
+.tool-compare + .compare-scroll {
+  margin-top: 20px;
+}
+@container (max-width: 1030px) {
+  .compare-picks:has(> :nth-child(4)) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .compare-pick:nth-child(even) .options {
+    left: auto;
+    right: 0;
+  }
+  .compare-pick:nth-child(3):not(:last-child) .options {
+    left: -4px;
+    right: auto;
+  }
+}
+@container (max-width: 770px) {
+  .compare-picks:not(:has(> :nth-child(4))) {
+    flex-direction: column;
+  }
+  .compare-pick .picker-trigger {
+    padding-block: 10px;
+  }
+}
+@media (max-width: 900px) {
+  .radar-layout {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .radar-layout svg {
+    max-width: 340px;
+  }
+  .compare-scroll {
+    --metric-width: 138px;
+    --model-width: 180px;
+  }
+  .compare-scroll th:first-child {
+    width: var(--metric-width);
+  }
+}
+@media (max-width: 640px) {
+  .compare-page .profile-title {
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+  .compare-page .profile-title h1 {
+    font-size: 22px;
+  }
+  .compare-page .profile-title .picker-trigger {
+    font-size: 12px;
+  }
+  .compare-page .profile-title .profile-picker {
+    margin-left: auto;
+  }
+  .compare-picks,
+  .compare-picks:has(> :nth-child(4)) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .compare-pick .picker-trigger small:last-child {
+    display: inline;
+    margin-left: 6px;
+  }
+  .compare-page .toggle {
+    width: 100%;
+  }
+  .compare-page .toggle button {
+    font-size: 12px;
+    flex: 1;
+    padding: 6px 2px;
+  }
+  .duel-labels {
+    font-size: 11px;
+  }
+  .duel-labels strong {
+    font-size: 21px;
+  }
+  .compare-scroll th,
+  .compare-scroll td {
+    padding: 10px 6px;
+  }
+  .compare-scroll {
+    --metric-width: 96px;
+    --model-width: 115px;
+  }
+  .compare-scroll th:first-child {
+    width: var(--metric-width);
+    font-size: 12px;
+  }
+  .compare-value {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .compare-value span {
+    width: auto;
+    text-align: left;
+  }
+  .compare-value div {
+    flex-basis: 100%;
+    order: 3;
+  }
+  .compare-value small {
+    min-width: 0;
+    margin-left: auto;
+  }
+  .tool-compare {
+    grid-template-columns: 1fr auto;
+    gap: 4px;
+  }
+  .tool-compare > div {
+    grid-column: 1/-1;
+    grid-row: 2;
+    height: 14px;
+  }
+  .radar-detail > div {
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,142 @@
+.picker {
+  position: relative;
+}
+.options {
+  position: absolute;
+  z-index: 4;
+  right: 0;
+  top: calc(100% + 7px);
+  width: min(374px, calc(100vw - 36px));
+  background: white;
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px #18164122;
+  font-size: 13px;
+}
+.options [type='search'] {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+.choices {
+  max-height: min(36dvh, 280px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #babed2 transparent;
+  margin: 8px 0;
+}
+.provider-name {
+  padding: 8px 6px 3px;
+  color: #666b82;
+  font-size: 12px;
+  font-weight: 600;
+}
+.choices > div + div {
+  margin-top: 5px;
+  border-top: 1px solid var(--line);
+}
+.option-group,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 6px;
+  border-radius: 6px;
+}
+.option-group:hover {
+  background: #f6f5ff;
+}
+.option-group img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+.option-group:has(.efforts) {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  row-gap: 6px;
+  padding-block: 8px;
+}
+.option-group strong {
+  font-weight: 600;
+}
+.single {
+  text-align: left;
+  flex: 1;
+  padding: 9px 18px 9px 0;
+  position: relative;
+  font-weight: 550;
+}
+.single small {
+  color: #6c7186;
+  font-size: 13px;
+  font-weight: 450;
+}
+.single[aria-pressed='true']::after {
+  content: '✓';
+  color: var(--violet);
+  position: absolute;
+  right: 1px;
+  font-weight: 700;
+}
+.efforts {
+  grid-column: 2;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.efforts button {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #f2f3f8;
+  font-size: 13px;
+}
+.efforts button[aria-pressed='true'] {
+  background: var(--violet);
+  color: white;
+}
+.empty {
+  padding: 30px;
+  text-align: center;
+}
+.actions {
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding: 11px 0 0;
+}
+.actions button,
+.reset {
+  font-size: 13px;
+  color: var(--violet);
+  font-weight: 550;
+}
+@media (max-width: 760px) {
+  #leaderboard .toolbar {
+    position: relative;
+    gap: 6px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+  .picker {
+    position: static;
+  }
+  .toolbar .picker {
+    flex: 1;
+  }
+  .toolbar .picker-trigger {
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    font-size: 13px;
+    padding-left: 11px;
+  }
+  .columns summary {
+    min-height: 38px;
+  }
+}

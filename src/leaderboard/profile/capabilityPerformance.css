@@ -1,0 +1,126 @@
+.dimension-row {
+  display: grid;
+  grid-template-columns: 116px minmax(170px, 1fr) 100px minmax(275px, 30%) 42px;
+  gap: clamp(12px, 1.7vw, 38px);
+  align-items: center;
+  padding: 17px 0;
+  border-top: 1px solid var(--line);
+}
+.dimension-row:last-child {
+  padding-bottom: 0;
+}
+.dimension-head {
+  padding: 0 0 12px;
+  border: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.dimension-row strong,
+.dimension-row b {
+  font-weight: 600;
+}
+.dimension-result,
+.dimension-best {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.dimension-result b {
+  width: 50px;
+  text-align: right;
+}
+.dimension-track {
+  flex: 1;
+  position: relative;
+  height: 6px;
+  background: #eceef5;
+  border-radius: 8px;
+  margin-inline: 6px;
+}
+.dimension-track div {
+  height: 100%;
+  background: var(--provider);
+  border-radius: inherit;
+  position: relative;
+}
+.dimension-track i,
+.dimension-track div::after {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid #727990;
+}
+.dimension-track div::after {
+  content: '';
+  left: 100%;
+  background: var(--provider);
+  border-color: white;
+  z-index: 1;
+  width: 10px;
+  height: 10px;
+}
+.dimension-gap,
+.dimension-head span:nth-child(3) {
+  text-align: center;
+  color: var(--muted);
+}
+.dimension-gap b {
+  color: #147850;
+}
+.dimension-best img {
+  width: 17px;
+  height: 17px;
+  object-fit: contain;
+}
+.dimension-best b {
+  margin-left: auto;
+}
+.dimension-rank,
+.dimension-head span:last-child {
+  text-align: right;
+}
+.dimension-rank {
+  color: var(--violet);
+  font-weight: 600;
+}
+@media (max-width: 860px) {
+  .dimension-head {
+    display: none;
+  }
+  .dimension-row:not(.dimension-head) {
+    grid-template-columns: 1fr auto auto;
+    gap: 12px;
+  }
+  .dimension-result {
+    grid-area: 2 / 1 / 3 / -1;
+  }
+  .dimension-result b {
+    text-align: left;
+  }
+  .dimension-best {
+    grid-area: 3 / 1 / 4 / -1;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .dimension-best::before {
+    content: 'Leader';
+    color: var(--muted);
+  }
+  .dimension-gap {
+    font-size: 12px;
+  }
+}
+@media (max-width: 480px) {
+  .dimension-panel .toggle {
+    width: 100%;
+  }
+  .dimension-panel .toggle button {
+    padding: 7px 2px;
+    font-size: 12px;
+    flex: 1;
+  }
+}
