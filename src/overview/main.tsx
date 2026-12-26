@@ -7,6 +7,7 @@ import { BrowserScene, useCamera } from './BrowserScene'
 import { Dataset } from './Dataset'
 import { ShiftDemo } from './ShiftDemo'
 import { MainResults } from './Results'
+import { VisitorCounter } from '../shared/VisitorCounter'
 import './overview.css'
 
 const sections = [
@@ -205,5 +206,6 @@ createRoot(document.getElementById('root')!).render(
       <a href="#overview">↑ Back to top</a>
       <a href={links.leaderboard}>Explore the leaderboard ↗</a>
     </footer>
+    <VisitorCounter page="overview" />
   </>,
 )

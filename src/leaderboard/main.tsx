@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Brand, Wordmark } from '../shared/Brand'
 import { links, resourceLink } from '../shared/links'
+import { VisitorCounter } from '../shared/VisitorCounter'
 import '../shared/base.css'
 import { Leaderboard } from './ranking/Leaderboard'
 import { Capability } from './charts/Capability'
@@ -211,6 +212,7 @@ function App() {
           </>
         )}
       </main>
+      <VisitorCounter page="leaderboard" />
     </>
   )
 }
