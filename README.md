@@ -13,9 +13,9 @@
 
 ## 📢 Updates
 
-- **2026-12-26** — WebTestBench has been rebuilt. **[\[Project Page\]](https://friedrichor.github.io/WebTestBench/)** **[\[Leaderboard\]](https://friedrichor.github.io/WebTestBench/leaderboard/)**
+- **December 26, 2026**: Our project page and leaderboard are live! WebTestBench has been rebuilt. **[\[Project Page\]](https://friedrichor.github.io/WebTestBench/)** **[\[Leaderboard\]](https://friedrichor.github.io/WebTestBench/leaderboard/)**
 
-> The previous WebTestBench codebase is archived on the [v0.0 branch](https://github.com/friedrichor/WebTestBench/tree/v0.0).
+> The previous WebTestBench codebase is available on the [v0.0 branch](https://github.com/friedrichor/WebTestBench/tree/v0.0).
 
 ## 🔍 Overview
 
