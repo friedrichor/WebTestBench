@@ -13,7 +13,7 @@
 
 ## 📢 Updates
 
-- **December 26, 2026**: Our project page and leaderboard are live! WebTestBench has been rebuilt. **[\[Project Page\]](https://friedrichor.github.io/WebTestBench/)** **[\[Leaderboard\]](https://friedrichor.github.io/WebTestBench/leaderboard/)**
+- **December 26, 2026**: Our **[project page](https://friedrichor.github.io/WebTestBench/)** and **[leaderboard](https://friedrichor.github.io/WebTestBench/leaderboard/)** are live! WebTestBench has been rebuilt. [\[Project Page\]](https://friedrichor.github.io/WebTestBench/) [\[Leaderboard\]](https://friedrichor.github.io/WebTestBench/leaderboard/)
 
 > The previous WebTestBench codebase is available on the [v0.0 branch](https://github.com/friedrichor/WebTestBench/tree/v0.0).
 
@@ -66,7 +66,7 @@ We evaluated 22 models with 300 trials per model (100 instances × 3 trials).
 WebTestBench spans **100 web applications** across **7 domains**. Its **1,750 verification checks** cover three dimensions: **Completeness**, **Correctness**, and **Constraint**. Of these, **448 checks** revealed defects that arose naturally during development.
 
 <p align="center">
-  <img src="assets/dataset.png" width="620" alt="Distribution of 100 applications across data management, workflow, tools, commerce, presentation, user-generated content, and search.">
+  <img src="assets/dataset.png" width="500" alt="Distribution of 100 applications across data management, workflow, tools, commerce, presentation, user-generated content, and search.">
 </p>
 
 ### Application gallery
