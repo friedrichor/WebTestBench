@@ -3,6 +3,17 @@ import assert from 'node:assert/strict'
 import { models } from '../src/leaderboard/data/benchmark.ts'
 import { comparisonLink, comparisonModels, headToHead } from '../src/leaderboard/data/comparison.ts'
 
+test('comparison links separate model keys with -vs- and accept slash-separated links', () => {
+  for (const count of [2, 3, 4]) {
+    const rows = models.slice(-count).reverse()
+    const keys = rows.map((model) => model.key)
+    const link = '#/compare/' + keys.join('-vs-')
+    assert.equal(comparisonLink(rows), link)
+    assert.deepEqual(comparisonModels(link), rows)
+    assert.deepEqual(comparisonModels('#/compare/' + keys.join('/')), rows)
+  }
+})
+
 test('comparison links preserve order, ignore invalid keys and enforce two to four distinct models', () => {
   const four = models.slice(0, 4).reverse()
   assert.deepEqual(comparisonModels(comparisonLink([...four, ...models])), four)

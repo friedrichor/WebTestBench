@@ -44,7 +44,7 @@ function Navigation() {
           </a>
         ))}
       </nav>
-      <a className="board" href={links.leaderboard}>
+      <a className="board" {...resourceLink(links.leaderboard)}>
         Leaderboard ↗
       </a>
     </header>
@@ -95,7 +95,7 @@ function Hero() {
                 </svg>
                 Dataset
               </a>
-              <a href={links.leaderboard}>
+              <a {...resourceLink(links.leaderboard)}>
                 <svg viewBox="0 0 24 24">
                   <path d="M3 21V10h6v11M9 21V3h6v18M15 21v-7h6v7M2 21h20" />
                 </svg>
@@ -204,7 +204,7 @@ createRoot(document.getElementById('root')!).render(
     </main>
     <footer>
       <a href="#overview">↑ Back to top</a>
-      <a href={links.leaderboard}>Explore the leaderboard ↗</a>
+      <a {...resourceLink(links.leaderboard)}>Explore the leaderboard ↗</a>
     </footer>
     <VisitorCounter page="overview" />
   </>,

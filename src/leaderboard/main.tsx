@@ -98,7 +98,7 @@ function Navigation({
           </button>
           <Brand href="#top" />
           <div className="topbar-links">
-            <a href={links.overview} target="_blank" rel="noreferrer">
+            <a {...resourceLink(links.overview)}>
               Overview<span aria-hidden="true"> ↗</span>
             </a>
             <a {...resourceLink(links.github)}>
@@ -174,6 +174,11 @@ function App() {
     window.addEventListener('hashchange', navigate)
     return () => window.removeEventListener('hashchange', navigate)
   }, [])
+  useEffect(() => {
+    if (!comparing) return
+    const link = comparisonLink(selection)
+    if (location.hash !== link) history.replaceState(history.state, '', link)
+  }, [comparing, selection])
   useEffect(() => {
     document.title = comparing
       ? 'Model Comparison · WebTestBench'
