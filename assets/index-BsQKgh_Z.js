@@ -1,0 +1,1 @@
+import{n as e}from"./VisitorCounter-DWM-xFCB.js";var t=document.createElement(`script`);t.id=`mapmyvisitors`,t.src=`https://mapmyvisitors.com/map.js?`+new URLSearchParams({d:e,cl:`ffffff`,w:`a`}),t.onerror=()=>document.getElementById(`map`).textContent=`Could not load MapMyVisitors.`,document.getElementById(`map`).append(t);

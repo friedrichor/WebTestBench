@@ -7,7 +7,7 @@ function directoryRedirects({
   middlewares: Connect.Server
   config: { base: string }
 }) {
-  const directories = ['overview', 'leaderboard'].map((page) => config.base + page)
+  const directories = ['overview', 'leaderboard', 'visitors'].map((page) => config.base + page)
   middlewares.use((req, res, next) => {
     const url = req.url ?? ''
     const path = url.split('?')[0]
@@ -33,7 +33,7 @@ export default defineConfig(({ command }) => ({
     outDir: '../dist',
     emptyOutDir: true,
     rolldownOptions: {
-      input: ['src/index.html', 'src/leaderboard/index.html', 'src/overview/index.html'],
+      input: ['src/index.html', 'src/leaderboard/index.html', 'src/overview/index.html', 'src/visitors/index.html'],
     },
   },
 }))

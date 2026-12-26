@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="robots" content="noindex">
+    <title>WebTestBench · Visitor map</title>
+    <style>
+      body { margin: 0; display: grid; place-items: center; min-height: 100svh; background: #faf9ff; }
+      main { box-sizing: border-box; width: min(94vw, 720px); background: white; padding: 20px; border-radius: 20px; }
+      h1 { font: 600 20px system-ui; color: #171931; margin: 0 0 16px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>WebTestBench visitor map</h1>
+      <div id="map"></div>
+    </main>
+    <script type="module">
+      import { siteId } from '../shared/VisitorCounter'
+      const script = document.createElement('script')
+      script.id = 'mapmyvisitors'
+      script.src = 'https://mapmyvisitors.com/map.js?' + new URLSearchParams({ d: siteId, cl: 'ffffff', w: 'a' })
+      script.onerror = () => document.getElementById('map').textContent = 'Could not load MapMyVisitors.'
+      document.getElementById('map').append(script)
+    </script>
+  </body>
+</html>

@@ -3,7 +3,7 @@ import { cp, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promise
 
 await mkdir('assets', { recursive: true })
 await cp('dist/assets', 'assets', { recursive: true })
-for (const page of ['index.html', 'leaderboard/index.html', 'overview/index.html']) {
+for (const page of ['index.html', 'leaderboard/index.html', 'overview/index.html', 'visitors/index.html']) {
   const html = await readFile('dist/' + page, 'utf8')
   await mkdir(dirname(page), { recursive: true })
   await writeFile(
