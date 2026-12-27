@@ -96,6 +96,23 @@ WebTestBench spans **100 web applications** across **7 domains**. Its **1,750 ve
   </tr>
 </table>
 
+### Harbor task format
+
+Each of the 100 WebTestBench instances is packaged as a Harbor task with the following structure.
+
+```text
+<task_id>/
+├── instruction.md          Development requirement, testing procedure, and output schemas
+├── task.toml               Task metadata, resource settings, and artifact paths
+├── environment/
+│   ├── Dockerfile          Application environment definition
+│   └── content.tgz         Application source code and dependency manifests
+└── tests/
+    └── gold.json           Reference checks and verdicts
+```
+
+The agent produces a checklist (`checklist.json`) and an execution report (`test_results.json`). The reference annotations in `tests/gold.json` are reserved for evaluation.
+
 ## 📖 Citation
 
 Coming soon
